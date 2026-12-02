@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 
@@ -5,152 +6,268 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="対話を通して自分の気持ちを言葉にし、自分らしい一歩を見つけるコーチング。">
-    <title>自分の心と向き合うコーチング｜Sample</title>
+    <meta name="theme-color" content="#fffdfa">
+    <title>沖野有基 コーチングサイト</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- ヘッダー -->
     <header class="site-header">
-        <a class="site-logo" href="index.html" aria-label="Sample ホーム">／Sample</a>
+
+        <a class="site-logo" href="index.html" aria-label="ホーム">
+            Your Life, Your Choice.
+        </a>
 
         <nav class="site-nav" aria-label="メインナビゲーション">
             <a class="is-current" href="index.html" aria-current="page">ホーム</a>
-            <a href="coaching.html">コーチング</a>
-            <a href="profile.html">プロフィール</a>
+            <a href="coaching.html">コーチングについて</a>
+            <a href="profile.html">コーチ紹介</a>
+            <a href="#flow-title">セッションの流れ</a>
             <a class="nav-contact" href="contact.html">お問い合わせ</a>
         </nav>
+
     </header>
 
     <main>
-        <section class="hero hero--photo">
-            <div class="hero__text">
-                <p class="hero__eyebrow">Your Life, Your Choice.</p>
-                <h1 class="hero__title">ほんとうは、<br>どうしたい？</h1>
-                <p class="hero__description">
-                    まだ気づいていない想いを、<br>
-                    対話を通して言葉にするコーチング。
-                </p>
-                <div class="hero__actions">
-                    <a class="button button--hero" href="coaching.html">
-                        コーチングについて見る <span aria-hidden="true">→</span>
-                    </a>
-                </div>
+
+        <!-- ファーストビュー -->
+      
+    
+    <section class="hero hero--photo">
+
+        <div class="hero__text">
+
+            <div class="hero__category">
+                <span class="hero__category-line"></span>
+                <span>PERSONAL COACHING</span>
+                <span class="hero__category-line"></span>
+      
             </div>
 
-            <div class="hero__image">
-                <img src="images/hero-photo.png" alt="コーチのプロフィール写真">
+            <h1 class="hero__title">
+                <span class="hero__title-small">ほんとうは、</span>
+                <span class="hero__title-main">どうしたい？</span>
+            </h1>
+
+            <p class="hero__description">
+                自分の気持ちや考えを整理し、<br>
+                本当に望んでいることを見つける。<br>
+                対話を通して、自分らしい一歩を一緒に考えます。
+            </p>
+
+            <div class="hero__actions">
+                <a class="button button--hero" href="contact.html">
+                    <span>無料体験セッション</span>
+                    <span class="hero__button-arrow" aria-hidden="true">→</span>
+                </a>
             </div>
-        </section>
 
-        <section class="section section--soft" aria-labelledby="worries-title">
-            <div class="section__inner">
-                <p class="section__eyebrow">YOUR FEELINGS</p>
-                <h2 class="section__title" id="worries-title">こんな気持ちはありませんか？</h2>
-                <p class="section__lead">うまく言葉にできなくても大丈夫。まずは、今の気持ちに気づくことから始めてみませんか。</p>
+            <p class="hero__note">
+                初めての方も安心してご利用いただけます
+            </p>
 
-                <div class="card-grid">
-                    <article class="simple-card">
-                        <img src="images/coaching_card_1.png" alt="悩みのカード1">
-                    </article>
-                    <article class="simple-card">
-                        <img src="images/coaching_card_2.png" alt="悩みのカード2">
-                    </article>
-                    <article class="simple-card">
-                        <img src="images/coaching_card_3.png" alt="悩みのカード3">
-                    </article>
-                    <article class="simple-card">
-                        <img src="images/coaching_card_4.png" alt="悩みのカード4">
-                    </article>
-                    <article class="simple-card">
-                        <img src="images/coaching_card_5.png" alt="悩みのカード5">
-                    </article>
-                </div>
-            </div>
-        </section>
+        </div>
 
+        <div class="hero__image">
+            <img src="images/明るい部屋で語る男性.webp" alt="自然な表情で微笑むコーチ">
+        </div>
+
+        <div class="hero__side-text" aria-hidden="true">
+            YOUR LIFE. YOUR CHOICE.
+        </div>
+
+        <div class="hero__number" aria-hidden="true">
+            01
+        </div>
+
+    </section>
+
+
+
+
+        <!-- コーチングについて -->
         <section class="section" aria-labelledby="coaching-title">
+
             <div class="section__inner coaching-preview">
+
                 <div class="coaching-preview__image">
-                    <img src="images/coaching-about.png" alt="コーチングを通して、自分の想いや次の一歩を見つけるイメージ">
+                    <img src="images/coaching-about.png"
+                         alt="コーチと相談者が落ち着いた空間で対話している様子">
                 </div>
 
                 <div class="coaching-preview__text">
+
                     <p class="section__eyebrow">ABOUT COACHING</p>
+
                     <h2 class="section__title" id="coaching-title">
-                        答えを急がず、<br>自分の想いに耳を傾ける。
+                        答えは、あなたの中にある。
                     </h2>
+
                     <p class="section__body">
-                        コーチングは、対話を通して考えや気持ちを整理し、
-                        自分の中にある答えや次の一歩を見つけていく時間です。
-                        無理に答えを出すのではなく、あなたのペースを大切にしながら一緒に考えていきます。
+                        コーチングは、答えを教えてもらう場所ではありません。
+                        対話を通して、自分の気持ちや考えを整理し、
+                        自分自身の答えを見つけていく時間です。
+                        <br><br>
+                        自分の本音に気づき、納得できる一歩を踏み出す。
+                        そんな時間を一緒につくっていきます。
                     </p>
+
                     <a class="text-link" href="coaching.html">
-                        コーチングについて詳しく見る <span aria-hidden="true">→</span>
+                        コーチングについて
+                        <span aria-hidden="true">→</span>
                     </a>
+
                 </div>
+
             </div>
+
         </section>
 
+
+        <!-- プロフィール -->
         <section class="section section--soft" aria-labelledby="profile-title">
+
             <div class="section__inner profile-preview">
+
                 <div class="profile-preview__image">
-                    <img src="images/profile.png" alt="コーチのプロフィール写真">
+                    <img src="images/profile.png"
+                         alt="コーチのプロフィール写真">
                 </div>
+
                 <div>
+
                     <p class="section__eyebrow">ABOUT ME</p>
-                    <h2 class="section__title" id="profile-title">コーチについて</h2>
+
+                    <h2 class="section__title" id="profile-title">
+                        自分の人生を、自分で選ぶ。
+                    </h2>
+
                     <p class="section__body">
                         初めまして、コーチのゆうちゃんです。<br>
-                        私はこれまで仕事や家族、プライベートでも<br>
-                        「やりたい」を大切にしながら生きてきました。<br>
-                        その中で、心が動くことに飛び込み、成長を感じ、<br>
-                        誰かの役に立てることの喜びを実感してきました。<br>
-
-                        コーチングを通して、あなたが本来持っている想いや可能性に気づき、<br>
-                        一歩踏みだすサポートが出来ればと思っています。<br>
+                        私はこれまで仕事や家族、プライベートでも
+                        「やりたい」を大切にしながら生きてきました。
+                        その中で、心が動くことに飛び込み、成長を感じ、
+                        誰かの役に立てることの喜びを実感してきました。
+                        <br><br>
+                        コーチングを通して、あなたが本来持っている
+                        想いや可能性に気づき、自分らしい人生を歩む
+                        お手伝いをしたい。それが、私の想いです。
                     </p>
-                    <a class="text-link" href="profile.html">プロフィールを詳しく見る <span aria-hidden="true">→</span></a>
+
+                    <a class="text-link" href="profile.html">
+                        コーチについて
+                        <span aria-hidden="true">→</span>
+                    </a>
+
                 </div>
+
+                <aside class="profile-credentials" aria-label="保有資格・経験">
+
+                    <h3>保有資格・経験</h3>
+
+                    <ul>
+                        <li>理学療法士</li>
+                        <li>銀座コーチングスクール認定プロコーチ</li>
+                        <li>事業所責任者・マネージャーとしての経験</li>
+                    </ul>
+
+                </aside>
+
             </div>
+
         </section>
 
+
+        <!-- セッションの流れ -->
         <section class="section" aria-labelledby="flow-title">
+
             <div class="section__inner">
+
                 <p class="section__eyebrow">HOW IT WORKS</p>
-                <h2 class="section__title" id="flow-title">ご相談からセッションまで</h2>
+
+                <h2 class="section__title" id="flow-title">
+                    ご相談からセッションまでの流れ
+                </h2>
+
                 <div class="flow-grid">
-                    <article class="flow-item"><span>01</span>
+
+                    <article class="flow-item">
+                        <span>01</span>
                         <h3>お問い合わせ</h3>
-                        <p>フォームからご連絡ください。</p>
+                        <p>まずはお気軽にご連絡ください。</p>
                     </article>
-                    <article class="flow-item"><span>02</span>
-                        <h3>日程・内容の確認</h3>
-                        <p>ご希望や気になることを伺います。</p>
+
+                    <article class="flow-item">
+                        <span>02</span>
+                        <h3>日程調整</h3>
+                        <p>ご都合の良い日時をお知らせください。</p>
                     </article>
-                    <article class="flow-item"><span>03</span>
-                        <h3>コーチング</h3>
-                        <p>落ち着いて話せる時間を一緒につくります。</p>
+
+                    <article class="flow-item">
+                        <span>03</span>
+                        <h3>無料体験セッション</h3>
+                        <p>対話を通して、今の想いやテーマを一緒に整理します。</p>
                     </article>
+
+                    <article class="flow-item">
+                        <span>04</span>
+                        <h3>継続セッション</h3>
+                        <p>あなたのペースで、一歩ずつ進んでいきます。</p>
+                    </article>
+
                 </div>
+
             </div>
+
         </section>
 
+
+        <!-- 最後のお問い合わせ -->
         <section class="contact-section" id="contact" aria-labelledby="contact-title">
+
             <div class="contact-section__inner">
-                <p class="section__eyebrow">CONTACT</p>
-                <h2 class="section__title" id="contact-title">まずは、気軽にお話しください。</h2>
-                <p>ご相談やご質問など、お気軽にお問い合わせください。</p>
-                <a class="button button--light" href="contact.html">お問い合わせ</a>
+
+                <p class="section__eyebrow">YOUR NEXT STEP</p>
+
+                <h2 class="section__title" id="contact-title">
+                    ほんとうは、どうしたい？
+                </h2>
+
+                <p>
+                    その気持ちを、まずは言葉にしてみませんか。<br>
+                    あなたの想いを聞かせてください。
+                </p>
+
+                <a class="button button--light" href="contact.html">
+                    無料体験セッションに申し込む
+                    <span aria-hidden="true">→</span>
+                </a>
+
             </div>
+
         </section>
+
     </main>
 
+
+    <!-- フッター -->
     <footer class="site-footer">
-        <a class="site-logo" href="index.html">／Sample</a>
-        <p>© Sample Coaching</p>
+
+        <a class="site-logo" href="index.html">
+            Your Life, Your Choice.
+        </a>
+
+        <p>© Your Life, Your Choice.</p>
+
     </footer>
 
 </body>
-
 </html>
