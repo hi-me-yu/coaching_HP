@@ -133,7 +133,7 @@ body {
 
 
 /* ==========================================
-   HERO
+   ホーム　HERO
    ========================================== */
 
 .hero--photo {
@@ -354,8 +354,130 @@ body {
 
 
 
+
+/* ==============================
+   EMPATHY SECTION
+============================== */
+
+.empathy {
+    width: 100%;
+    padding: 75px 6% 80px;
+    background: #faf6eb;
+    box-sizing: border-box;
+}
+
+.empathy__inner {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* 見出し */
+.empathy__heading {
+    position: relative;
+    margin-bottom: 30px;
+    padding-bottom: 22px;
+    text-align: center;
+}
+
+.empathy__eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    color: #8C6848;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 0.3em;
+}
+
+.empathy__heading h2 {
+    margin: 0;
+    color: #35251C;
+    font-family: "Noto Serif JP", serif;
+    font-size: 50px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    line-height: 1.5;
+}
+
+/* 見出し下のライン */
+.empathy__heading::after {
+    content: "";
+    position: absolute;
+    /* bottom: 0; */
+    margin-top: 15px;
+    left: 50%;
+    width: 55px;
+    height: 2px;
+    background: #A47B52;
+    transform: translateX(-50%);
+}
+
+/* 悩みリスト */
+.empathy__list {
+    border-top: 1px solid #C8BFB3;
+}
+
+.empathy__item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 23px 18px;
+
+    transition:
+        transform 0.35s ease,
+        background-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+/* 区切り線 */
+.empathy__item::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: #C8BFB3;
+}
+
+/* 番号 */
+.empathy__number {
+    flex-shrink: 0;
+    color: #8C6848;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+}
+
+/* 文章 */
+.empathy__item p {
+    margin: 0;
+    color: #49372B;
+    font-family: "Noto Serif JP", serif;
+    font-size: 21px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    line-height: 1.8;
+}
+
+/* 強調部分 */
+.empathy__item p span {
+    color: #8C6848;
+    font-weight: 600;
+}
+
+/* ホバー演出 */
+.empathy__item:hover {
+    z-index: 2;
+    transform: translateY(-6px);
+    background-color: #EDE2D2;
+    box-shadow: 0 10px 25px rgba(53, 37, 28, 0.12);
+    border-radius: 3px;
+}
+
+
 /* ==========================================
-   SECTION COMMON
+   ホーム　SECTION COMMON
    ========================================== */
 
 .section {
@@ -754,6 +876,28 @@ body {
         grid-column: 1 / -1;
     }
 
+     .empathy {
+        padding: 28px 5%;
+    }
+
+    .empathy__cards {
+        gap: 12px;
+    }
+
+    .empathy__card {
+        min-height: 145px;
+        padding: 15px 8px;
+    }
+
+    .empathy__text {
+        font-size: 12px;
+    }
+
+    .empathy__title::before,
+    .empathy__title::after {
+        max-width: 65px;
+    }
+
 }
 
 /* ==========================================
@@ -973,5 +1117,8 @@ body {
     .profile-preview__image img {
         height: 290px;
     }
+
+
+
 
 }
