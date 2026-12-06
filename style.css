@@ -356,7 +356,7 @@ body {
 
 
 /* ==============================
-   EMPATHY SECTION
+   共感部分
 ============================== */
 
 .empathy {
@@ -390,7 +390,7 @@ body {
 
 .empathy__heading h2 {
     margin: 0;
-    color: #35251C;
+    color: black;
     font-family: "Noto Serif JP", serif;
     font-size: 50px;
     font-weight: 600;
@@ -477,7 +477,7 @@ body {
 
 
 /* ==========================================
-   ホーム　SECTION COMMON
+   ホーム　全体セクション形ぞろえ
    ========================================== */
 
 .section {
@@ -528,210 +528,601 @@ body {
     line-height: 2.1;
 }
 
+
+
 /* ==========================================
-   WORRIES CARD
-   3枚 + 2枚の配置
+   ホーム　コーチングとは
    ========================================== */
 
-.section[aria-labelledby="worries-title"] .section__title,
-.section[aria-labelledby="worries-title"] .section__eyebrow {
-    text-align: center;
-}
-
-.card-grid {
-    display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 18px;
-}
-
-.card-grid > .simple-card {
-    grid-column: span 2;
-    min-width: 0;
-    margin: 0;
+.coaching-about {
+    position: relative;
+    display: block;
+    width: 100%;
     padding: 0;
-
-    overflow: hidden;
-
-    background: #fff;
-    border: 1px solid #eee7de;
-    border-radius: 12px;
-
-    box-shadow: 0 5px 20px rgb(70 55 40 / 5%);
+    margin: 0;
+    background: #ffffff;
+    box-sizing: border-box;
 }
 
-.card-grid > .simple-card:nth-child(4) {
-    grid-column: 2 / span 2;
-}
-
-.card-grid > .simple-card:nth-child(5) {
-    grid-column: 4 / span 2;
-}
-
-.card-grid > .simple-card img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-}
-
-/* ==========================================
-   COACHING PREVIEW
-   ========================================== */
-
-.coaching-preview {
-    display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
+/* セクション全体 */
+.coaching-about__visual {
+    position: relative;
+    display: flex;
     align-items: center;
-    gap: clamp(35px, 6vw, 78px);
-}
-
-.coaching-preview__image {
-    min-height: 350px;
-    overflow: hidden;
-}
-
-.coaching-preview__image img {
-    display: block;
+    justify-content: flex-end;
     width: 100%;
-    height: 390px;
+    height: 620px;
+    padding: 50px 9%;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: #ffffff;
+}
 
+/* 左側のコンパス画像 */
+.coaching-about__background {
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 65%;
+    height: 100%;
     object-fit: cover;
     object-position: center;
+    transform: translateX(-20px);
 
-    border-radius: 0;
+    /* 画像の右端を徐々に透明にする */
+    -webkit-mask-image: linear-gradient(
+        to right,
+        #000000 0%,
+        #000000 65%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to right,
+        #000000 0%,
+        #000000 65%,
+        transparent 100%
+    );
 }
 
-.coaching-preview__text .section__eyebrow {
+/* 画像から文章側へ白く溶け込ませる */
+.coaching-about__visual::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0) 20%,
+        rgba(255, 255, 255, 0.08) 30%,
+        rgba(255, 255, 255, 0.30) 40%,
+        rgba(255, 255, 255, 0.65) 52%,
+        rgba(255, 255, 255, 0.90) 62%,
+        #ffffff 72%,
+        #ffffff 100%
+    );
+    pointer-events: none;
+}
+
+/* 右側の文章 */
+.coaching-about__content {
+    position: relative;
+    z-index: 2;
+    width: 85%;
+    max-width: 760px;
+    margin-left: auto;
+    padding: 20px 0;
+    box-sizing: border-box;
+    transform: translateX(80px);
+}
+
+/* 英字見出し */
+.coaching-about__eyebrow {
+    margin: 0 0 18px;
+    color: #a47745;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.32em;
     text-align: left;
 }
 
-.coaching-preview__text .section__title {
-    margin-bottom: 18px;
+/* メインタイトル */
+.coaching-about__title {
+    margin: 0 0 24px;
+    color: black;
+    font-family: "Noto Serif JP", serif;
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    line-height: 1.5;
 }
 
-.coaching-preview__text .section__body {
-    margin-bottom: 24px;
+/* キャッチコピー */
+.coaching-about__catch {
+    margin: 0 0 22px;
+    color: #35251b;
+    font-family: "Noto Serif JP", serif;
+    font-size: 65px;
+    font-weight: 650;
+    line-height: 1.0;
+    letter-spacing: -0.04em;
+    white-space: nowrap;
+    text-shadow: 1px 2px 0 rgba(120, 85, 50, 0.08);
+}
+
+/* キャッチコピーのアクセント部分 */
+.coaching-about__catch span {
+    display: inline-block;
+    color: #b47b3c;
+    background: none;
+    -webkit-text-fill-color: #b47b3c;
+    animation: none;
+}
+
+/* 説明文 */
+.coaching-about__description {
+    margin-top: 50px;
+    margin-bottom: 28px;
+}
+
+.coaching-about__description p {
+    margin: 0 0 14px;
+    color: #65574a;
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
 }
 
 /* 詳細リンク */
-.text-link {
+.coaching-about__link {
+    position: relative;
     display: inline-flex;
     align-items: center;
-
-    margin-top: 16px;
-    padding: 10px 22px;
-
+    justify-content: space-between;
+    gap: 18px;
+    padding: 13px 22px;
     color: #725638;
-    border: 1px solid #9b7958;
+    border: 1px solid #a98b6b;
     border-radius: 999px;
-
-    font-size: 13px;
-    gap: 12px;
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    overflow: hidden;
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
 }
 
-.text-link:hover {
-    color: #fff;
+/* ボタンの光 */
+.coaching-about__link::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 70%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, 0.45),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: left 2.0s ease;
+}
+
+.coaching-about__link:hover::before {
+    left: 150%;
+}
+
+.coaching-about__link:hover {
+    color: #ffffff;
     background: #8b6844;
+    transform: translateY(-3px);
     text-decoration: none;
+}
+
+/* リンクの文字と矢印を光より前に表示 */
+.coaching-about__link span {
+    position: relative;
+    z-index: 1;
+}
+
+/* リンクの矢印 */
+.coaching-about__arrow {
+    font-size: 17px;
+    line-height: 1;
 }
 
 /* ==========================================
    PROFILE PREVIEW
-   写真・紹介文・資格の3カラム
    ========================================== */
 
+.profile-section {
+    position: relative;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background: #FAF6EB;
+    overflow: hidden;
+}
+
+/* 全体レイアウト */
 .profile-preview {
+    position: relative;
     display: grid;
-    grid-template-columns: 0.9fr 1.15fr 0.8fr;
+    grid-template-columns: 1.1fr 0.9fr;
     align-items: center;
-    gap: 30px;
+    padding: 100px 9%;
+    box-sizing: border-box;
 }
 
-/* プロフィール文章を少し右へ */
-.profile-preview > div:nth-child(2) {
-    transform: translateX(20px);
-}
-
+/* ==========================================
+   PROFILE IMAGE
+   ========================================== */
 
 .profile-preview__image {
-    height: 700px;
-    /* min-height: 330px; */
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    right: 0;
+    width: 46%;
+    height: 100%;
     overflow: hidden;
-    background: #eee7de;
+    background: #e9dfd1;
 }
 
+/* 写真 */
 .profile-preview__image img {
+    display: block;
     width: 100%;
     height: 100%;
-    /* min-height: 200px; */
-    object-fit: contain;
-    object-position: 35% center;
+    object-fit: cover;
+    object-position: center 30%;
+    transform: scale(1);
+    transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-.profile-preview > div:nth-child(2) .section__eyebrow {
-    text-align: left;
+/* ホバーでゆっくり拡大 */
+.profile-preview__image:hover img {
+    transform: scale(1.10);
 }
 
-.profile-preview > div:nth-child(2) .section__title {
-    font-size: clamp(25px, 2.5vw, 33px);
-}
+/* ==========================================
+   IMAGE BLENDING
+   ========================================== */
 
-/* 資格・経験のボックス */
-.profile-credentials {
-    transform: translateY(30px);
-    padding: 25px 22px;
-    border-radius: 10px;
-    background: #f6f0e8;
-      transform: translateY(50px);
-}
-
-.profile-credentials h3 {
-    margin: 0 0 16px;
-    padding-bottom: 10px;
-
-    color: #76583b;
-    border-bottom: 1px solid #e4d8c9;
-
-    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
-    font-size: 17px;
-    font-weight: 400;
-}
-
-.profile-credentials ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.profile-credentials li {
-    position: relative;
-
-    margin-top: 12px;
-    padding-left: 23px;
-
-    color: #5d554d;
-    font-size: 12px;
-    line-height: 1.7;
-}
-
-.profile-credentials li::before {
+/* 左側を背景に溶け込ませる */
+.profile-preview__image::before {
+    content: "";
     position: absolute;
-    top: 0.2em;
-    left: 0;
+    z-index: 2;
+    inset: 0;
+    pointer-events: none;
 
-    display: grid;
-    width: 16px;
-    height: 16px;
-    place-items: center;
+    background: linear-gradient(
+        to right,
+        #FAF6EB 0%,
+        rgba(250, 246, 235, 0.75) 10%,
+        rgba(250, 246, 235, 0.25) 28%,
+        transparent 48%
+    );
+}
 
-    color: #fff;
-    background: #d7bd99;
+/* 上下の境目 */
+.profile-preview__image::after {
+    content: "";
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+    pointer-events: none;
+
+    background: linear-gradient(
+        to bottom,
+        #FAF6EB 0%,
+        rgba(250, 246, 235, 0.35) 3%,
+        transparent 12%,
+        transparent 88%,
+        rgba(250, 246, 235, 0.35) 97%,
+        #FAF6EB 100%
+    );
+}
+
+/* ==========================================
+   ORIGINAL IMAGE LIGHT EFFECT
+   ========================================== */
+
+/* 写真の上をゆっくり横切る光 */
+.profile-preview__image-light {
+    position: absolute;
+    z-index: 4;
+    top: -20%;
+    left: -55%;
+    width: 35%;
+    height: 140%;
+    pointer-events: none;
+
+    background: linear-gradient(
+        105deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.03) 25%,
+        rgba(255, 255, 255, 0.22) 50%,
+        rgba(255, 255, 255, 0.03) 75%,
+        transparent 100%
+    );
+
+    transform: skewX(-18deg);
+    animation: profile-image-shine 9s ease-in-out infinite;
+}
+
+@keyframes profile-image-shine {
+    0%, 45% {
+        left: -55%;
+        opacity: 0;
+    }
+
+    52% {
+        opacity: 1;
+    }
+
+    75% {
+        left: 120%;
+        opacity: 0.8;
+    }
+
+    85%, 100% {
+        left: 120%;
+        opacity: 0;
+    }
+}
+
+/* ==========================================
+   PROFILE IMAGE LABEL
+   ========================================== */
+
+.profile-preview__image-label {
+    position: absolute;
+    z-index: 5;
+    right: 0;
+    bottom: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    padding: 15px 23px;
+
+    color: #ffffff;
+    background: rgba(53, 37, 27, 0.88);
+
+    font-family: Georgia, serif;
+    letter-spacing: 0.18em;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background 0.35s ease,
+        padding 0.35s ease;
+}
+
+.profile-preview__image-label:hover {
+    color: #ffffff;
+    background: rgba(139, 96, 53, 0.96);
+    padding-right: 30px;
+    text-decoration: none;
+}
+
+.profile-preview__image-label span:first-child {
+    font-size: 9px;
+}
+
+.profile-preview__image-label span:last-child {
+    font-size: 13px;
+}
+
+/* ==========================================
+   PROFILE CONTENT
+   ========================================== */
+
+.profile-preview__content {
+    position: relative;
+    z-index: 5;
+    grid-column: 1;
+    width: 100%;
+    max-width: 680px;
+    padding: 12px 10px 12px 0;
+    box-sizing: border-box;
+    transform: translateX(-10px);
+}
+
+/* 英字見出し */
+.profile-preview__eyebrow {
+    margin: 0 0 6px;
+    color: #a47745;
+    font-family: Georgia, serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.32em;
+}
+
+/* メインタイトル */
+.profile-preview__title {
+    margin: 0;
+    color: #493729;
+    font-family: "Noto Serif JP", serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.04em;
+}
+
+/* タイトルのアクセント */
+.profile-preview__title span {
+    display: inline-block;
+    color: #a66c32;
+    text-shadow: 1px 2px 0 rgba(120, 85, 50, 0.08);
+}
+
+/* ==========================================
+   ORIGINAL ACCENT ANIMATION
+   ========================================== */
+
+.profile-preview__accent {
+    width: 60px;
+    height: 2px;
+    margin: 17px 0 13px;
+
+    background: linear-gradient(
+        90deg,
+        #a66c32,
+        #d5b486
+    );
+
+    transform-origin: left center;
+    animation: profile-accent-flow 4s ease-in-out infinite alternate;
+}
+
+@keyframes profile-accent-flow {
+    0% {
+        transform: scaleX(1);
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: scaleX(1.65);
+        opacity: 1;
+    }
+}
+
+/* ==========================================
+   PROFILE MESSAGE
+   ========================================== */
+
+.profile-preview__message {
+    margin: 0 0 14px;
+    color: #493729;
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.7;
+    letter-spacing: 0.04em;
+}
+
+/* 自己紹介文 */
+.profile-preview__body {
+    display: block;
+    width: 480px;
+    max-width: 100%;
+    margin: 0;
+
+    color: #65574a;
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.9;
+    letter-spacing: 0.04em;
+}
+
+/* ==========================================
+   PROFILE BUTTON
+   ========================================== */
+
+.profile-preview__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    margin-top: 28px;
+    padding: 7px 8px 7px 25px;
+
+    color: #59432f;
+    background: #d8c4a9;
+
+    border: 1px solid #c3a782;
+    border-radius: 50px;
+
+    box-shadow:
+        0 3px 8px rgba(100, 75, 48, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.55);
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+/* 矢印の丸いパーツ */
+.profile-preview__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 39px;
+    height: 39px;
+
+    color: #725638;
+    background: #f0e4d1;
+
+    border: 1px solid #d2b995;
     border-radius: 50%;
 
-    content: "✓";
-    font-size: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease,
+        border-color 0.35s ease;
 }
 
+/* ホバー */
+.profile-preview__link:hover {
+    color: #ffffff;
+    background: #a97949;
+    border-color: #a97949;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 7px 16px rgba(100, 75, 48, 0.20),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+    text-decoration: none;
+}
+
+/* 矢印 */
+.profile-preview__link:hover .profile-preview__arrow {
+    color: #ffffff;
+    background: #795638;
+    border-color: #795638;
+    transform: translateX(3px);
+}
+
+/* クリック時 */
+.profile-preview__link:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(100, 75, 48, 0.12);
+}
 /* ==========================================
    SESSION FLOW
    ========================================== */
