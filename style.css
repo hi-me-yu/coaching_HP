@@ -132,6 +132,9 @@ body {
 }
 
 
+
+
+
 /* ==========================================
    ホーム　HERO
    ========================================== */
@@ -1123,125 +1126,624 @@ body {
     transform: translateY(0);
     box-shadow: 0 2px 5px rgba(100, 75, 48, 0.12);
 }
+
+
+
+
+
+
+
+/* ==========================================
+   SESSION OVERVIEW
+   ========================================== */
+
+.session-overview {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: none;
+    padding: 90px 5% 75px;
+    margin: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+/* ==========================================
+   SESSION BACKGROUND IMAGE
+   ========================================== */
+
+.session-overview__background {
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    left: 0;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    opacity: 0.42;
+    pointer-events: none;
+}
+
+/* コンテンツ全体 */
+.session-overview__inner {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   SESSION HEADING
+   ========================================== */
+
+.session-overview__heading {
+    margin-bottom: 55px;
+    text-align: center;
+}
+
+.session-overview__eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+
+    margin: 0 0 15px;
+
+    color: #a47745;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.35em;
+}
+
+.session-overview__eyebrow::before,
+.session-overview__eyebrow::after {
+    content: "";
+    width: 90px;
+    height: 1px;
+    background: #c7a477;
+}
+
+.session-overview__title {
+    margin: 0 0 12px;
+
+    color: #493021;
+    font-family: "Noto Serif JP", serif;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.session-overview__subtitle {
+    margin: 0;
+
+    color: #725b47;
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    letter-spacing: 0.08em;
+}
+
+
+/* ==========================================
+   SESSION CONTENT
+   ========================================== */
+
+.session-overview__content {
+    display: grid;
+
+    grid-template-columns: 2.5fr 1fr;
+    align-items: center;
+
+    gap: 55px;
+    width: 100%;
+}
+
+
 /* ==========================================
    SESSION FLOW
    ========================================== */
 
-.flow-grid {
+.session-flow {
     display: grid;
+
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    margin-top: 38px;
-    gap: 16px;
+    align-items: start;
+
+    gap: 22px;
+    width: 100%;
 }
 
-.flow-item {
-    padding: 24px 18px;
-
-    background: transparent;
-    border: 0;
-    border-top: 1px solid #e6d9c9;
-
+.session-flow__item {
+    position: relative;
+    padding: 0 5px;
     text-align: center;
 }
 
-.flow-item > span {
-    display: inline-grid;
-    width: 42px;
-    height: 42px;
-    place-items: center;
+/* 丸いアイコン */
+.session-flow__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-    color: #fff;
-    background: #c39a68;
+    width: 125px;
+    height: 125px;
+
+    margin: 0 auto 22px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        145deg,
+        #f4e6d3,
+        #e8d3b9
+    );
+
+    border: 1px solid rgba(174, 132, 83, 0.20);
+}
+
+.session-flow__icon span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    color: #ffffff;
+    background: #a97949;
+
     border-radius: 50%;
 
     font-family: Georgia, serif;
     font-size: 17px;
 }
 
-.flow-item h3 {
-    margin: 12px 0 6px;
+/* ステップ間の矢印 */
+.session-flow__item:not(:last-child)::after {
+    content: "›";
 
-    color: #51463b;
-    font-size: 15px;
+    position: absolute;
+    top: 35px;
+    right: -17px;
+
+    color: #bd9668;
+    font-family: Georgia, serif;
+    font-size: 45px;
+    line-height: 1;
+}
+
+.session-flow__item h3 {
+    margin: 0 0 13px;
+
+    color: #493729;
+    font-family: "Noto Serif JP", serif;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.session-flow__item p {
+    margin: 0;
+
+    color: #766657;
+    font-family: "Noto Serif JP", serif;
+    font-size: 14px;
+    line-height: 1.9;
+    letter-spacing: 0.02em;
+}
+
+
+/* ==========================================
+   SESSION PRICE
+   ========================================== */
+
+.session-price {
+    padding: 15px 0 15px 40px;
+
+    border-left: 1px solid #c6a47c;
+
+    text-align: center;
+}
+
+.session-price__eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin: 0 0 15px;
+
+    color: #a47745;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+}
+
+.session-price__eyebrow::before,
+.session-price__eyebrow::after {
+    content: "";
+    width: 35px;
+    height: 1px;
+    background: #c7a477;
+}
+
+.session-price__title {
+    margin: 0 0 30px;
+
+    color: #493021;
+    font-family: "Noto Serif JP", serif;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+/* 料金一覧 */
+.session-price__list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.session-price__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.session-price__label {
+    display: inline-block;
+    flex-shrink: 0;
+
+    padding: 10px 17px;
+
+    color: #62452e;
+    background: #efdfca;
+
+    border-radius: 50px;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.session-price__value {
+    margin: 0;
+
+    color: #493021;
+    font-family: "Noto Serif JP", serif;
+    font-size: 27px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.session-price__value span {
+    margin-left: 3px;
+    font-size: 13px;
     font-weight: 500;
 }
 
-.flow-item p {
-    color: #7b7167;
+.session-price__note {
+    margin: 25px 0 0;
+    padding-top: 15px;
+
+    color: #806d5b;
+    border-top: 1px solid #d8c5ad;
+
+    font-family: "Noto Serif JP", serif;
     font-size: 12px;
-    line-height: 1.8;
 }
 
+
 /* ==========================================
-   CONTACT SECTION
+   SESSION DETAIL BUTTON
    ========================================== */
 
-.contact-section {
-    position: relative;
-    overflow: hidden;
+.session-overview__action {
+    display: flex;
+    justify-content: center;
 
-    padding: 92px 24px;
-
-    color: #39342f;
-    text-align: left;
-
-    background:
-        linear-gradient(
-            90deg,
-            rgb(255 250 242 / 88%) 0%,
-            rgb(255 250 242 / 60%) 48%,
-            rgb(255 250 242 / 8%) 100%
-        ),
-        url("./images/profile-bg.png") center / cover no-repeat;
+    margin-top: 55px;
 }
 
-.contact-section__inner {
-    width: min(100%, 1160px);
-    margin: 0 auto;
+.session-overview__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 28px;
+    min-width: 480px;
+
+    padding: 14px 18px 14px 35px;
+
+    color: #ffffff;
+
+    background: linear-gradient(
+        110deg,
+        #98683d,
+        #bd8d55
+    );
+
+    border: 1px solid #d0ad80;
+    border-radius: 50px;
+
+    box-shadow:
+        0 5px 14px rgba(92, 62, 35, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
-.contact-section .section__eyebrow {
-    color: #98734e;
-    text-align: left;
+.session-overview__button:hover {
+    color: #ffffff;
+
+    background: linear-gradient(
+        110deg,
+        #76502f,
+        #9b6a3c
+    );
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 9px 20px rgba(92, 62, 35, 0.28);
+
+    text-decoration: none;
 }
 
-.contact-section .section__title {
-    max-width: 650px;
-    color: #39342f;
-    font-size: clamp(30px, 4vw, 43px);
+/* 矢印 */
+.session-overview__button-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    color: #76502f;
+    background: #fff6e9;
+
+    border-radius: 50%;
+
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+
+    transition: transform 0.3s ease;
 }
 
-.contact-section p:not(.section__eyebrow) {
-    color: #514940;
-    font-size: 15px;
+.session-overview__button:hover .session-overview__button-arrow {
+    transform: translateX(4px);
 }
 
-.button--light {
-    min-width: 260px;
 
-    color: #fff;
-    background: var(--color-accent-dark);
-    border: none;
-    border-radius: 999px;
-}
-
-.button--light:hover {
-    color: #fff;
-    background: var(--color-accent);
-}
 
 /* ==========================================
-   FOOTER
+   フッター
    ========================================== */
 
 .site-footer {
-    padding: 25px 5%;
-    background: #fffdfa;
+    position: relative;
+
+    width: 100%;
+    padding: 55px 6% 20px;
+
+    box-sizing: border-box;
+
+    color: #f8eddd;
+    background: #35251b;
 }
 
-.site-footer .site-logo {
-    font-size: 21px;
+/* フッター上部 */
+.site-footer__main {
+    display: grid;
+
+    grid-template-columns: 1fr 2.5fr 1fr;
+    align-items: center;
+
+    gap: 30px;
+
+    max-width: 1500px;
+    margin: 0 auto;
+
+    padding-bottom: 40px;
 }
+
+
+/* ==========================================
+   FOOTER BRAND
+   ========================================== */
+
+.site-footer__brand {
+    padding-right: 25px;
+
+    border-right: 1px solid rgba(230, 207, 177, 0.45);
+}
+
+.site-footer__logo {
+    display: inline-block;
+
+    color: #f8eddd;
+
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: 0.04em;
+
+    text-decoration: none;
+}
+
+.site-footer__logo:hover {
+    color: #d9b17d;
+    text-decoration: none;
+}
+
+.site-footer__message {
+    margin: 13px 0 0;
+
+    color: #d9c5aa;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+}
+
+
+/* ==========================================
+   FOOTER NAVIGATION
+   ========================================== */
+
+.site-footer__nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px 22px;
+}
+
+.site-footer__nav a {
+    color: #f5e8d6;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    letter-spacing: 0.03em;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.site-footer__nav a:hover {
+    color: #d8ad77;
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   FOOTER CONTACT
+   ========================================== */
+
+.site-footer__contact {
+    padding-left: 25px;
+
+    border-left: 1px solid rgba(230, 207, 177, 0.45);
+
+    text-align: center;
+}
+
+.site-footer__contact p {
+    margin: 0 0 15px;
+
+    color: #f5e8d6;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 13px;
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+}
+
+.site-footer__contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+    padding: 12px 25px;
+
+    color: #493021;
+    background: #efdbbd;
+
+    border: 1px solid #e5c99f;
+    border-radius: 50px;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 18px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.site-footer__contact-button:hover {
+    color: #493021;
+    background: #ffffff;
+
+    transform: translateY(-3px);
+
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   FOOTER BOTTOM
+   ========================================== */
+
+.site-footer__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    max-width: 1500px;
+    margin: 0 auto;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(230, 207, 177, 0.35);
+}
+
+.site-footer__bottom p,
+.site-footer__bottom a {
+    margin: 0;
+
+    color: #d9c5aa;
+
+    font-family: Georgia, serif;
+    font-size: 11px;
+    letter-spacing: 0.03em;
+}
+
+.site-footer__bottom a {
+    text-decoration: none;
+}
+
+.site-footer__bottom a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+
+
+
 
 /* ==========================================
    TABLET

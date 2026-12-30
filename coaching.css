@@ -1,0 +1,1558 @@
+
+/* ==========================================
+   COACHING PAGE
+   Your Life, Your Choice.
+   ========================================== */
+
+.coaching-main,
+.coaching-explanation,
+.coaching-dialogue,
+.coaching-process,
+.coaching-session-info,
+.coaching-contact {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.coaching-main *,
+.coaching-explanation *,
+.coaching-dialogue *,
+.coaching-process *,
+.coaching-session-info *,
+.coaching-contact * {
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   01. メインビジュアル
+   ========================================== */
+
+.coaching-main {
+    position: relative;
+    width: 100%;
+    height: 440px;
+    overflow: hidden;
+    background: #f5eee5;
+}
+
+
+/* ==========================================
+   背景画像
+   ========================================== */
+
+.coaching-main__visual {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+/* 画像の上に薄いベージュのベール */
+
+.coaching-main__visual::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(255, 253, 250, 0.78) 0%,
+            rgba(255, 253, 250, 0.55) 40%,
+            rgba(255, 253, 250, 0.08) 80%
+        );
+}
+
+
+.coaching-main__visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 65%;
+}
+
+
+/* ==========================================
+   テキスト
+   ========================================== */
+
+.coaching-main__content {
+    position: absolute;
+    z-index: 1;
+    top: 55%;
+    left: 50%;
+    width: 90%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+
+/* ==========================================
+   英字ラベル
+   ========================================== */
+
+.coaching-main__eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 0 0 35px;
+    color: #a47745;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+}
+
+.coaching-main__eyebrow-line {
+    display: block;
+    width: 55px;
+    height: 1px;
+    background: #a47745;
+}
+
+/* ABOUT COACHING の後ろ側の線 */
+
+.coaching-main__eyebrow::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 1px;
+    background: #805a35;
+}
+
+
+/* ==========================================
+   メインタイトル
+   ========================================== */
+
+.coaching-main__title {
+    margin: 0;
+    color: #493729;
+    font-family: "Noto Serif JP", serif;
+    font-size: 80px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+}
+
+
+/* ==========================================
+   説明文
+   ========================================== */
+
+.coaching-main__description {
+    margin: 22px 0 0;
+    color: #674c3a;
+    font-family: "Noto Serif JP", serif;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 1.8;
+    letter-spacing: 0.06em;
+}
+
+
+/* ==========================================
+   セクション番号
+   ========================================== */
+
+.coaching-main__number {
+    position: absolute;
+    z-index: 1;
+    right: 4%;
+    bottom: 15px;
+    color: rgba(255, 253, 250, 0.8);
+    font-family: Georgia, serif;
+    font-size: 72px;
+    font-style: italic;
+    line-height: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   02. コーチングとは
+   ========================================== */
+
+.coaching-explanation {
+    position: relative;
+    padding: 50px 7% 80px;
+    background: #fffdfa;
+    overflow: hidden;
+}
+
+.coaching-explanation__inner {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+
+/* ==========================================
+   セクション見出し
+   ========================================== */
+
+.coaching-section-heading {
+    position: relative;
+    margin-bottom: 55px;
+    text-align: center;
+}
+
+.coaching-section-heading__eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    margin: 0 0 18px;
+    color: #a47745;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.35em;
+}
+
+.coaching-section-heading__eyebrow::before,
+.coaching-section-heading__eyebrow::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 1px;
+    background: #c7a477;
+}
+
+.coaching-section-heading__title {
+    margin: 0;
+    color: #493729;
+    font-family: "Noto Serif JP", serif;
+    font-size: 43px;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 0.08em;
+}
+
+.coaching-section-heading__title span {
+    color: #a47745;
+}
+
+.coaching-section-heading__lead {
+    margin: 18px 0 0;
+    color: #76695c;
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+}
+
+
+/* ==========================================
+   3つのステップ
+   ========================================== */
+
+.coaching-steps {
+    display: grid;
+    grid-template-columns: 1fr 55px 1fr 55px 1fr;
+    align-items: center;
+    gap: 0;
+}
+
+.coaching-step {
+    position: relative;
+    min-height: 245px;
+    padding: 20px 20px 25px;
+    background: #f8f3eb;
+    border-top: 1px solid #d9c6ad;
+    border-bottom: 1px solid #d9c6ad;
+    text-align: center;
+}
+
+.coaching-step:nth-of-type(3) {
+    background: #f3e9dc;
+}
+
+.coaching-step:nth-of-type(5) {
+    background: #eee1d0;
+}
+
+.coaching-step__number {
+    display: block;
+    color: rgba(164, 119, 69, 0.25);
+    font-family: Georgia, serif;
+    font-size: 82px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.06em;
+}
+
+.coaching-step__content {
+    position: relative;
+    margin-top: -8px;
+}
+
+.coaching-step__label {
+    margin: 0 0 5px;
+    color: #a47745;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+}
+
+.coaching-step__title {
+    margin: 0 0 15px;
+    color: #493729;
+    font-family: "Noto Serif JP", serif;
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.coaching-step__description {
+    margin: 0;
+    color: #76695c;
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.9;
+    letter-spacing: 0.04em;
+}
+
+
+/* ==========================================
+   ステップをつなぐライン
+   ========================================== */
+
+.coaching-step__connector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.coaching-step__connector span {
+    position: relative;
+    display: block;
+    width: 42px;
+    height: 1px;
+    background: #b18b60;
+}
+
+.coaching-step__connector span::after {
+    content: "";
+    position: absolute;
+    top: -4px;
+    right: 0;
+    width: 8px;
+    height: 8px;
+    border-top: 1px solid #b18b60;
+    border-right: 1px solid #b18b60;
+    transform: rotate(45deg);
+}
+
+
+/* ==========================================
+   セクションの締め
+   ========================================== */
+
+.coaching-explanation__message {
+    position: relative;
+    margin-top: 50px;
+    padding: 27px 20px;
+    background: #493729;
+    text-align: center;
+}
+
+.coaching-explanation__message-label {
+    margin: 0 0 10px;
+    color: #d5b58d;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+}
+
+.coaching-explanation__message-text {
+    margin: 0;
+    color: #fffdfa;
+    font-family: "Noto Serif JP", serif;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.8;
+    letter-spacing: 0.07em;
+}
+
+.coaching-explanation__message-text span {
+    color: #e4c49b;
+    font-weight: 700;
+}
+
+/* ==========================================
+   ホバーアクション
+   ========================================== */
+
+.coaching-step {
+    transition:
+        transform 0.4s ease,
+        background-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.coaching-step:hover {
+    transform: translateY(-8px);
+    background: #eee1d0;
+    box-shadow: 0 12px 25px rgba(73, 55, 41, 0.10);
+}
+
+.coaching-step__number {
+    transition:
+        color 0.4s ease,
+        transform 0.4s ease;
+}
+
+.coaching-step:hover .coaching-step__number {
+    color: rgba(164, 119, 69, 0.55);
+    transform: scale(1.08);
+}
+
+.coaching-step__connector span {
+    transition: transform 0.4s ease;
+}
+
+.coaching-step:hover + .coaching-step__connector span {
+    transform: translateX(5px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   03. DIALOGUE
+   写真と文章の2カラムレイアウト
+   ========================================== */
+
+.coaching-dialogue {
+    padding: 65px 7% 65px;
+    background: #f5eee5;
+}
+
+.coaching-dialogue__inner {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+
+/* ==========================================
+   セクション見出し
+   ========================================== */
+
+.coaching-dialogue .coaching-section-heading {
+    margin-bottom: 35px;
+}
+
+.coaching-dialogue .coaching-section-heading__eyebrow {
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.coaching-dialogue .coaching-section-heading__title {
+    font-size: 34px;
+    line-height: 1.5;
+}
+
+.coaching-dialogue .coaching-section-heading__lead {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   写真と文章のレイアウト
+   ========================================== */
+
+.coaching-dialogue__layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 40px;
+}
+
+
+/* ==========================================
+   左側：横長のコーチング写真
+   ========================================== */
+
+.coaching-dialogue__visual {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    align-self: center;
+    overflow: hidden;
+    background: #e5d8c8;
+}
+
+.coaching-dialogue__visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    transition: transform 0.7s ease;
+}
+
+.coaching-dialogue__visual:hover img {
+    transform: scale(1.04);
+}
+
+
+/* ==========================================
+   右側：3つの変化
+   ========================================== */
+
+.coaching-dialogue__list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-top: 1px solid #cfc0ad;
+}
+
+
+/* 各項目 */
+
+.coaching-dialogue__item {
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    align-items: start;
+    gap: 12px;
+    padding: 15px 8px;
+    border-bottom: 1px solid #cfc0ad;
+    transition:
+        background-color 0.35s ease,
+        transform 0.35s ease;
+}
+
+.coaching-dialogue__item:hover {
+    background: rgba(255, 253, 250, 0.7);
+    transform: translateX(5px);
+}
+
+
+/* ==========================================
+   番号
+   ========================================== */
+
+.coaching-dialogue__number {
+    padding-top: 5px;
+    color: rgba(164, 119, 69, 0.5);
+    font-family: Georgia, serif;
+    font-size: 50px;
+    font-style: italic;
+    line-height: 1;
+    transition:
+        color 0.35s ease,
+        transform 0.35s ease;
+}
+
+.coaching-dialogue__item:hover .coaching-dialogue__number {
+    color: #a47745;
+    transform: scale(1.08);
+}
+
+
+/* ==========================================
+   英字ラベル
+   ========================================== */
+
+.coaching-dialogue__label {
+    margin: 0 0 7px;
+    color: #a47745;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+
+/* ==========================================
+   見出し
+   ========================================== */
+
+.coaching-dialogue__content h3 {
+    margin: 0 0 8px;
+    color: #493729;
+    font-family: "Noto Serif JP", serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+}
+
+
+/* ==========================================
+   説明文
+   ========================================== */
+
+.coaching-dialogue__content > p:last-child {
+    margin: 0;
+    color: #6c5e51;
+    font-family: "Noto Serif JP", serif;
+    font-size: 14px;
+    line-height: 1.8;
+    letter-spacing: 0.025em;
+}
+
+
+/* ==========================================
+   下部メッセージ
+   ========================================== */
+
+.coaching-dialogue__message {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.coaching-dialogue__message-label {
+    margin: 0 0 8px;
+    color: #a47745;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+.coaching-dialogue__message-text {
+    margin: 0;
+    color: #493729;
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 0.06em;
+}
+
+.coaching-dialogue__message-text span {
+    color: #a47745;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   04. SESSION PROCESS
+   図形で見せる3ステップ
+   ========================================== */
+
+.coaching-process {
+    padding: 110px 6% 100px;
+    background: #fffdfa;
+}
+
+.coaching-process__inner {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.coaching-process__flow {
+    display: grid;
+    grid-template-columns: 1fr 70px 1fr 70px 1fr;
+    align-items: center;
+    gap: 12px;
+    margin-top: 70px;
+}
+
+.coaching-process__step {
+    text-align: center;
+}
+
+.coaching-process__shape {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 205px;
+    height: 205px;
+    margin: 0 auto 30px;
+    color: #fffaf3;
+    background: linear-gradient(145deg, #b88b5b, #805a35);
+    border: 1px solid #c7a477;
+    border-radius: 50%;
+    box-shadow:
+        0 12px 30px rgba(92, 62, 35, 0.15),
+        inset 0 0 0 9px rgba(255, 250, 243, 0.12);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.coaching-process__step:hover .coaching-process__shape {
+    transform: translateY(-9px) scale(1.04);
+    box-shadow: 0 18px 35px rgba(92, 62, 35, 0.22);
+}
+
+.coaching-process__shape--middle {
+    background: linear-gradient(145deg, #a47a4d, #674c3a);
+}
+
+.coaching-process__shape--last {
+    background: linear-gradient(145deg, #c09a6d, #91643b);
+}
+
+.coaching-process__step-number {
+    margin-bottom: 4px;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 0.25em;
+}
+
+.coaching-process__step-count {
+    font-family: Georgia, serif;
+    font-size: 57px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.coaching-process__step h3 {
+    margin: 0 0 14px;
+    color: #493729;
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.coaching-process__step p {
+    margin: 0;
+    color: #76695c;
+    font-family: "Noto Serif JP", serif;
+    font-size: 14px;
+    line-height: 1.9;
+    letter-spacing: 0.025em;
+}
+
+.coaching-process__connector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding-bottom: 90px;
+}
+
+.coaching-process__connector span {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 1px;
+    background: #c6a47c;
+}
+
+.coaching-process__connector span::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    right: 0;
+    width: 10px;
+    height: 10px;
+    border-top: 1px solid #a47745;
+    border-right: 1px solid #a47745;
+    transform: rotate(45deg);
+}
+
+.coaching-process__message {
+    margin: 65px 0 0;
+    padding: 25px 15px;
+    color: #725b47;
+    background: #f5eee5;
+    border-top: 1px solid #e3d5c2;
+    border-bottom: 1px solid #e3d5c2;
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 2;
+    letter-spacing: 0.06em;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   05. FREE TRIAL CTA
+   ページの締めくくり・無料体験への誘導
+   ========================================== */
+
+.coaching-session-info {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 540px;
+    padding: 55px 30px;
+
+    overflow: hidden;
+    background: #35251b;
+    text-align: center;
+}
+
+
+/* ==========================================
+   背景写真
+   ========================================== */
+
+.coaching-session-info__visual {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.coaching-session-info__visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 48%;
+
+    transform: scale(1.02);
+}
+
+
+/* ==========================================
+   写真の上に重ねるレイヤー
+   背景全体の明るさを残し、文字周辺だけ調整
+   ========================================== */
+
+.coaching-session-info__overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background:
+        radial-gradient(
+            ellipse 55% 75% at 58% 50%,
+            rgba(35, 25, 17, 0.42) 0%,
+            rgba(35, 25, 17, 0.22) 55%,
+            transparent 100%
+        );
+}
+
+
+/* ==========================================
+   コンテンツ全体
+   ========================================== */
+
+.coaching-session-info__inner {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* ==========================================
+   英字メッセージ
+   ========================================== */
+
+.coaching-session-info__eyebrow {
+    margin: 0 0 15px;
+
+    color: #f0d6ae;
+
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.35em;
+
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ==========================================
+   装飾線
+   ========================================== */
+
+.coaching-session-info__line {
+    width: 45px;
+    height: 1px;
+
+    margin: 0 auto 20px;
+
+    background: #d9b17d;
+}
+
+
+/* ==========================================
+   メインタイトル
+   ========================================== */
+
+.coaching-session-info__inner h2 {
+    margin: 0 0 18px;
+
+    color: #fffaf3;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: clamp(40px, 4.5vw, 56px);
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: 0.12em;
+
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+.coaching-session-info__inner h2 span {
+    color: #f0c994;
+}
+
+
+/* ==========================================
+   メッセージ
+   ========================================== */
+
+.coaching-session-info__description {
+    margin: 0 0 10px;
+
+    color: rgba(255, 250, 243, 0.96);
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 15px;
+    line-height: 1.9;
+    letter-spacing: 0.06em;
+
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.coaching-session-info__message {
+    margin: 0 0 18px;
+
+    color: rgba(255, 250, 243, 0.96);
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 15px;
+    line-height: 1.9;
+    letter-spacing: 0.06em;
+
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ==========================================
+   最後の一言
+   ========================================== */
+
+.coaching-session-info__closing {
+    margin: 0 0 25px;
+
+    color: #f0d6ae;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ==========================================
+   無料体験ボタン
+   ========================================== */
+
+.coaching-session-info__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+    min-width: 370px;
+
+    padding: 16px 23px 16px 28px;
+
+    color: #493021;
+    background: #efdbbd;
+
+    border: 1px solid #e5c99f;
+    border-radius: 50px;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.coaching-session-info__link:hover {
+    color: #493021;
+    background: #ffffff;
+
+    transform: translateY(-3px);
+
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   ボタンの矢印
+   ========================================== */
+
+.coaching-session-info__link span:last-child {
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+
+    transition: transform 0.3s ease;
+}
+
+.coaching-session-info__link:hover span:last-child {
+    transform: translateX(5px);
+}
+
+
+/* ==========================================
+   文字の視認性を全体的に向上
+   背景画像・overlayは変更しない
+   ========================================== */
+
+/* 英字タイトル */
+
+.coaching-session-info__eyebrow {
+    color: #fff2dc;
+    font-weight: 700;
+
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.75),
+        0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+
+/* メインタイトル */
+
+.coaching-session-info__inner h2 {
+    color: #ffffff;
+    font-weight: 600;
+
+    text-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.8),
+        0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+
+/* タイトルの強調部分 */
+
+.coaching-session-info__inner h2 span {
+    color: #ffe0ad;
+}
+
+
+/* 説明文 */
+
+.coaching-session-info__description {
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.85),
+        0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+/* メインメッセージ */
+
+.coaching-session-info__message {
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.85),
+        0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+/* 最後の一言 */
+
+.coaching-session-info__closing {
+    color: #ffe0ad;
+
+    font-size: 19px;
+    font-weight: 600;
+
+    text-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.85),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+
+/* 無料体験ボタン */
+
+.coaching-session-info__link {
+    color: #35251b;
+    background: #fff0d8;
+
+    border: 1px solid #ffffff;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+.coaching-session-info__link:hover {
+    color: #35251b;
+    background: #ffffff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   FOOTER BOTTOM
+   ========================================== */
+
+.site-footer__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    max-width: 1500px;
+    margin: 0 auto;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(230, 207, 177, 0.35);
+}
+
+.site-footer__bottom p,
+.site-footer__bottom a {
+    margin: 0;
+
+    color: #d9c5aa;
+
+    font-family: Georgia, serif;
+    font-size: 11px;
+    letter-spacing: 0.03em;
+}
+
+.site-footer__bottom a {
+    text-decoration: none;
+}
+
+.site-footer__bottom a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+/* ==========================================
+   TABLET
+   ========================================== */
+
+@media (max-width: 1000px) {
+
+    .coaching-main {
+        min-height: auto;
+        padding: 125px 5% 90px;
+    }
+
+    .coaching-main__inner {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .coaching-main__visual {
+        height: 470px;
+    }
+
+    .coaching-main__content {
+        padding-left: 0;
+    }
+
+    .coaching-main__catch {
+        font-size: 29px;
+    }
+
+    .coaching-explanation__body {
+        gap: 35px;
+    }
+
+    .coaching-process__flow {
+        grid-template-columns: 1fr 35px 1fr 35px 1fr;
+        gap: 5px;
+    }
+
+    .coaching-process__shape {
+        width: 165px;
+        height: 165px;
+    }
+
+    .coaching-process__step-count {
+        font-size: 48px;
+    }
+
+    .coaching-process__step h3 {
+        font-size: 17px;
+    }
+
+    .coaching-session-info__inner {
+        gap: 35px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+   ========================================== */
+
+@media (max-width: 760px) {
+
+    .coaching-main {
+        min-height: auto;
+        padding: 110px 22px 75px;
+    }
+
+    .coaching-main__background-text {
+        top: 100px;
+        left: 0;
+        font-size: 85px;
+    }
+
+    .coaching-main__inner {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .coaching-main__visual {
+        height: 340px;
+    }
+
+    .coaching-main__visual-label {
+        left: 20px;
+        bottom: 20px;
+    }
+
+    .coaching-main__visual-number {
+        top: 12px;
+        right: 18px;
+        font-size: 35px;
+    }
+
+    .coaching-main__content {
+        padding: 0 3px;
+    }
+
+    .coaching-main__eyebrow {
+        font-size: 12px;
+    }
+
+    .coaching-main__title {
+        font-size: 32px;
+    }
+
+    .coaching-main__catch {
+        font-size: clamp(24px, 6vw, 31px);
+    }
+
+    .coaching-main__description {
+        font-size: 14px;
+    }
+
+    .coaching-main__note {
+        font-size: 13px;
+    }
+
+    .coaching-main__scroll {
+        display: none;
+    }
+
+
+    /* 共通見出し */
+
+    .coaching-section-heading {
+        margin-bottom: 40px;
+    }
+
+    .coaching-section-heading__eyebrow {
+        gap: 12px;
+        font-size: 11px;
+    }
+
+    .coaching-section-heading__eyebrow::before,
+    .coaching-section-heading__eyebrow::after {
+        width: 30px;
+    }
+
+    .coaching-section-heading__title {
+        font-size: 25px;
+    }
+
+    .coaching-section-heading__lead {
+        font-size: 13px;
+    }
+
+
+    /* コーチングとは */
+
+    .coaching-explanation {
+        padding: 75px 22px;
+    }
+
+    .coaching-explanation__body {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .coaching-explanation__main-text p {
+        font-size: 14px;
+        line-height: 2.1;
+    }
+
+    .coaching-explanation__quote {
+        padding: 40px 20px 30px;
+    }
+
+
+    /* 対話から生まれる変化 */
+
+    .coaching-dialogue {
+        padding: 75px 22px;
+    }
+
+    .coaching-dialogue__item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 25px 12px;
+    }
+
+    .coaching-dialogue__number {
+        font-size: 25px;
+    }
+
+    .coaching-dialogue__content h3 {
+        font-size: 20px;
+    }
+
+    .coaching-dialogue__content > p:last-child {
+        font-size: 13px;
+    }
+
+
+    /* セッションの進め方 */
+
+    .coaching-process {
+        padding: 75px 22px;
+    }
+
+    .coaching-process__flow {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 45px;
+    }
+
+    .coaching-process__step {
+        width: 100%;
+    }
+
+    .coaching-process__shape {
+        width: 155px;
+        height: 155px;
+        margin-bottom: 20px;
+    }
+
+    .coaching-process__step-count {
+        font-size: 44px;
+    }
+
+    .coaching-process__step h3 {
+        font-size: 18px;
+    }
+
+    .coaching-process__step p {
+        font-size: 13px;
+    }
+
+    .coaching-process__connector {
+        width: 1px;
+        height: 45px;
+        padding: 0;
+    }
+
+    .coaching-process__connector span {
+        width: 1px;
+        height: 100%;
+    }
+
+    .coaching-process__connector span::after {
+        top: auto;
+        right: -4px;
+        bottom: 0;
+        transform: rotate(135deg);
+    }
+
+    .coaching-process__message {
+        margin-top: 40px;
+        font-size: 13px;
+    }
+
+
+    /* セッション案内 */
+
+    .coaching-session-info {
+        padding: 65px 22px;
+    }
+
+    .coaching-session-info__inner {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .coaching-session-info__visual {
+        height: 260px;
+    }
+
+    .coaching-session-info__content h2 {
+        font-size: 27px;
+    }
+
+    .coaching-session-info__content > p:not(.coaching-session-info__eyebrow) {
+        font-size: 13px;
+    }
+
+    .coaching-session-info__link {
+        width: 100%;
+        min-width: 0;
+        gap: 12px;
+        padding: 14px 15px;
+        font-size: 14px;
+    }
+
+
+    /* CTA */
+
+    .coaching-contact {
+        padding: 75px 22px;
+    }
+
+    .coaching-contact h2 {
+        font-size: 28px;
+    }
+
+    .coaching-contact__description {
+        font-size: 13px;
+    }
+
+    .coaching-contact__button {
+        width: 100%;
+        min-width: 0;
+        gap: 12px;
+        padding: 15px 18px;
+        font-size: 14px;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+   ========================================== */
+
+@media (max-width: 480px) {
+
+    .coaching-main__visual {
+        height: 280px;
+    }
+
+    .coaching-main__title {
+        font-size: 29px;
+    }
+
+    .coaching-main__catch {
+        font-size: 24px;
+    }
+
+    .coaching-section-heading__title {
+        font-size: 22px;
+    }
+
+    .coaching-dialogue__content h3 {
+        font-size: 18px;
+    }
+
+}

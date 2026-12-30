@@ -1,0 +1,809 @@
+
+/* ==========================================
+   PROFILE PAGE
+   ========================================== */
+
+
+
+
+
+
+
+/* ==========================================
+   01. PROFILE HERO
+   ========================================== */
+
+.profile-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 54% 46%;
+  margin-top: 80px;
+  min-height: 700px;
+  overflow: hidden;
+  background: #fffdfa;
+}
+
+/* ---------- 左側：プロフィール写真 ---------- */
+
+.profile-hero__visual {
+  position: relative;
+  height: 700px;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px 30px 35px;
+  background: #fffdfa;
+  overflow: hidden;
+}
+
+/* 写真エリア */
+.profile-hero__image-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* 写真 */
+.profile-hero__visual img {
+  display: block;
+  width: 100%;
+  height: 700px;
+  object-fit: contain;
+  object-position: center bottom;
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+/* ホバー時の拡大 */
+.profile-hero__image-frame:hover img {
+  transform: scale(1.045);
+}
+
+/* 写真の外側に繊細なライン */
+.profile-hero__image-frame::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 12px;
+  border: 1px solid rgba(164, 122, 77, 0.45);
+  pointer-events: none;
+}
+
+/* 写真キャプション */
+.profile-hero__photo-caption {
+  position: absolute;
+  z-index: 3;
+  left: 55px;
+  bottom: 48px;
+  margin: 0;
+  color: #fffdfa;
+  font-family: Georgia, serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- 右側：プロフィール紹介 ---------- */
+
+.profile-hero__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 65px 8% 75px 0;
+  background: #fffdfa;
+}
+
+.profile-hero__eyebrow {
+  margin: 0 0 28px;
+  color: #a47745;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.38em;
+}
+
+.profile-hero__intro {
+  margin: 0 0 10px;
+  color: #777067;
+  font-family: "Noto Serif JP", serif;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+}
+
+.profile-hero__title {
+  margin: 0;
+  color: #39342f;
+  font-family: "Noto Serif JP", serif;
+  font-size: clamp(43px, 4.3vw, 60px);
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: 0.07em;
+}
+
+.profile-hero__title span {
+  color: #a47745;
+}
+
+.profile-hero__line {
+  width: 55px;
+  height: 1px;
+  margin: 28px 0;
+  background: #a47745;
+}
+
+.profile-hero__message {
+  margin: 0 0 18px;
+  color: #39342f;
+  font-family: "Noto Serif JP", serif;
+  font-size: clamp(22px, 2vw, 28px);
+  font-weight: 500;
+  line-height: 1.9;
+  letter-spacing: 0.08em;
+}
+
+.profile-hero__description {
+  margin: 0;
+  color: #777067;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 2.3;
+  letter-spacing: 0.07em;
+}
+
+/* ---------- リンク ---------- */
+
+.profile-hero__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  width: fit-content;
+  margin-top: 32px;
+  padding-bottom: 9px;
+  color: #805a35;
+  border-bottom: 1px solid rgba(164, 122, 77, 0.6);
+  font-family: "Noto Serif JP", serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.profile-hero__link:hover {
+  color: #39342f;
+  border-color: #39342f;
+}
+
+.profile-hero__link span:last-child {
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+
+.profile-hero__link:hover span:last-child {
+  transform: translateY(5px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   02. MY STORY
+   1画面分にコンパクトにまとめる
+   ========================================== */
+
+.profile-story {
+    min-height: 650px;
+
+    padding: 80px 7% 65px;
+
+    display: flex;
+    align-items: center;
+
+    background: #fffdfa;
+}
+
+.profile-story__inner {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+}
+
+.profile-story__heading {
+    margin-bottom: 35px;
+}
+
+.profile-story__heading h2 {
+    margin: 0;
+
+    color: #493729;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 0.08em;
+}
+
+.profile-story__heading h2 span {
+    color: #a47745;
+}
+
+.profile-story__catch {
+    margin: 15px 0 0;
+
+    color: #a47745;
+
+    font-size: 13px;
+    letter-spacing: 0.1em;
+}
+
+
+/* 本文 */
+
+.profile-story__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    column-gap: 55px;
+    row-gap: 15px;
+
+    color: #62594f;
+
+    font-size: 14px;
+    line-height: 2.15;
+    letter-spacing: 0.035em;
+}
+
+.profile-story__content p {
+    margin: 0;
+}
+
+.profile-story__bottom {
+    display: flex;
+    gap: 35px;
+
+    margin-top: 38px;
+    padding-top: 20px;
+
+    border-top: 1px solid #e8dfd4;
+
+    color: #946b43;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+}
+
+
+/* ==========================================
+   03. MY PHILOSOPHY
+   大きなメッセージを中心にしたデザイン
+   ========================================== */
+
+.profile-philosophy {
+    position: relative;
+
+    min-height: 760px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 7%;
+
+    overflow: hidden;
+
+    background: #493729;
+}
+
+
+/* 背景の大きな文字 */
+
+.profile-philosophy__background-text {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    color: rgba(255, 250, 243, 0.035);
+
+    font-family: Georgia, serif;
+    font-size: clamp(180px, 30vw, 430px);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+
+    white-space: nowrap;
+
+    pointer-events: none;
+}
+
+
+/* コンテンツ */
+
+.profile-philosophy__inner {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.profile-philosophy__eyebrow {
+    margin: 0 0 35px;
+
+    color: #d8b88f;
+
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.4em;
+}
+
+.profile-philosophy__title {
+    margin: 0;
+
+    color: #fffaf3;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 0.12em;
+}
+
+.profile-philosophy__title span {
+    color: #e5c49c;
+}
+
+.profile-philosophy__divider {
+    width: 60px;
+    height: 1px;
+
+    margin: 40px auto;
+
+    background: #c8a477;
+}
+
+.profile-philosophy__message {
+    margin: 0 0 17px;
+
+    color: rgba(255, 250, 243, 0.88);
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    line-height: 2.1;
+    letter-spacing: 0.07em;
+}
+
+
+/* キーワード */
+
+.profile-philosophy__keywords {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+
+    margin-top: 45px;
+}
+
+.profile-philosophy__keywords span {
+    position: relative;
+
+    color: #e5c49c;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 14px;
+    letter-spacing: 0.15em;
+}
+
+.profile-philosophy__keywords span:not(:last-child)::after {
+    content: "";
+
+    position: absolute;
+
+    top: 50%;
+    right: -24px;
+
+    width: 3px;
+    height: 3px;
+
+    transform: translateY(-50%);
+
+    background: #b48b5e;
+    border-radius: 50%;
+}
+
+
+/* 最後のメッセージ */
+
+.profile-philosophy__closing {
+    margin: 65px 0 0;
+
+    color: #fffaf3;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 2;
+    letter-spacing: 0.1em;
+}
+
+
+/* ==========================================
+   04. MY JOURNEY
+   これまでの歩み
+   ========================================== */
+
+.profile-journey {
+    padding: 110px 7% 120px;
+
+    background: #fffdfa;
+}
+
+.profile-journey__inner {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.profile-journey__heading {
+    margin-bottom: 60px;
+
+    text-align: center;
+}
+
+.profile-journey__heading .profile-section__title {
+    margin: 0;
+
+    color: #493729;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+}
+
+.profile-journey__heading .profile-section__lead {
+    margin: 20px 0 0;
+
+    color: #777067;
+
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* タイムライン */
+
+.profile-timeline {
+    position: relative;
+
+    max-width: 780px;
+    margin: 0 auto;
+
+    padding: 10px 0;
+}
+
+.profile-timeline::before {
+    content: "";
+
+    position: absolute;
+
+    top: 20px;
+    bottom: 20px;
+    left: 112px;
+
+    width: 1px;
+
+    background: #d9c5aa;
+}
+
+.profile-timeline__item {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: 90px 1fr;
+
+    gap: 65px;
+
+    padding: 20px 0 30px;
+}
+
+
+/* 年号 */
+
+.profile-timeline__year {
+    position: relative;
+
+    margin: 0;
+    padding-top: 2px;
+
+    color: #a47745;
+
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.profile-timeline__year::after {
+    content: "";
+
+    position: absolute;
+
+    top: 8px;
+    right: -30px;
+
+    width: 11px;
+    height: 11px;
+
+    background: #b18a60;
+
+    border: 4px solid #fffdfa;
+    border-radius: 50%;
+
+    box-sizing: content-box;
+}
+
+
+/* 経歴内容 */
+
+.profile-timeline__content {
+    padding-bottom: 22px;
+
+    border-bottom: 1px solid #eee6dc;
+}
+
+.profile-timeline__content h3 {
+    margin: 0 0 9px;
+
+    color: #493729;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.8;
+    letter-spacing: 0.04em;
+}
+
+.profile-timeline__content p {
+    margin: 0;
+
+    color: #777067;
+
+    font-size: 14px;
+    line-height: 1.9;
+    letter-spacing: 0.03em;
+}
+
+
+/* 2026年 */
+
+.profile-timeline__item--highlight .profile-timeline__content {
+    padding: 22px 25px;
+
+    background: #f8f2e9;
+
+    border: 1px solid #eadcc9;
+}
+
+.profile-timeline__item--highlight .profile-timeline__year {
+    color: #805a35;
+}
+
+
+/* 現在 */
+
+.profile-timeline__item--current {
+    padding-bottom: 0;
+}
+
+.profile-timeline__item--current .profile-timeline__year {
+    color: #805a35;
+
+    font-size: 17px;
+    letter-spacing: 0.12em;
+}
+
+.profile-timeline__item--current .profile-timeline__content {
+    padding: 22px 25px;
+
+    background: #493729;
+
+    border: none;
+}
+
+.profile-timeline__item--current .profile-timeline__content h3 {
+    color: #f5dfc0;
+}
+
+.profile-timeline__item--current .profile-timeline__content p {
+    color: rgba(255, 250, 243, 0.85);
+}
+
+.profile-timeline__item--current .profile-timeline__year::after {
+    background: #805a35;
+}
+
+
+/* ==========================================
+   05. CONTACT
+   ========================================== */
+
+.profile-contact {
+    position: relative;
+
+    padding: 95px 30px 85px;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        120deg,
+        #493729,
+        #35251b
+    );
+
+    text-align: center;
+}
+
+.profile-contact::before {
+    content: "";
+
+    position: absolute;
+
+    width: 430px;
+    height: 430px;
+
+    top: -270px;
+    right: 10%;
+
+    border: 1px solid rgba(239, 219, 189, 0.12);
+    border-radius: 50%;
+}
+
+.profile-contact::after {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    bottom: -240px;
+    left: 8%;
+
+    border: 1px solid rgba(239, 219, 189, 0.12);
+    border-radius: 50%;
+}
+
+.profile-contact__inner {
+    position: relative;
+    z-index: 1;
+
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.profile-contact__eyebrow {
+    margin: 0 0 22px;
+
+    color: #e2c69f;
+
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.35em;
+}
+
+.profile-contact__inner h2 {
+    margin: 0 0 25px;
+
+    color: #fffaf3;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 1.8;
+    letter-spacing: 0.09em;
+}
+
+.profile-contact__message {
+    margin: 0 0 35px;
+
+    color: rgba(255, 250, 243, 0.9);
+
+    font-size: 15px;
+    line-height: 2.1;
+    letter-spacing: 0.04em;
+}
+
+
+/* ボタン */
+
+.profile-contact__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 35px;
+
+    min-width: 340px;
+
+    padding: 17px 25px 17px 30px;
+
+    color: #493021;
+    background: #efdbbd;
+
+    border: 1px solid #e5c99f;
+    border-radius: 50px;
+
+    font-family: "Noto Serif JP", serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.profile-contact__button:hover {
+    color: #493021;
+    background: #ffffff;
+
+    transform: translateY(-3px);
+}
+
+.profile-contact__button span:last-child {
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+
+    transition: transform 0.3s ease;
+}
+
+.profile-contact__button:hover span:last-child {
+    transform: translateX(5px);
+}
+
+.profile-contact__closing {
+    margin: 55px 0 0;
+
+    color: rgba(239, 219, 189, 0.65);
+
+    font-family: Georgia, serif;
+    font-size: 10px;
+    letter-spacing: 0.35em;
+}
+
+
+/* ==========================================
+   END
+   ========================================== */

@@ -1,106 +1,448 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="コーチのプロフィールと大切にしている想いをご紹介します。">
-    <title>プロフィール｜Sample</title>
+    <meta name="description" content="コーチのゆーちゃんのプロフィール。これまでの歩みやコーチングへの想いをご紹介します。">
+
+    <title>コーチ紹介｜Your Life, Your Choice.</title>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profile.css">
 </head>
 
 <body>
 
+    <!-- ==========================================
+         HEADER
+         ========================================== -->
+
     <header class="site-header">
-        <a class="site-logo" href="index.html" aria-label="Sample ホーム">／Sample</a>
+
+        <a class="site-logo" href="index.html" aria-label="ホーム">
+            Your Life, Your Choice.
+        </a>
+
         <nav class="site-nav" aria-label="メインナビゲーション">
             <a href="index.html">ホーム</a>
-            <a href="coaching.html">コーチング</a>
-            <a class="is-current" href="profile.html" aria-current="page">プロフィール</a>
+            <a href="coaching.html">コーチングについて</a>
+            <a class="is-current" href="profile.html" aria-current="page">コーチ紹介</a>
+            <a href="session.html">セッションの流れ</a>
             <a class="nav-contact" href="contact.html">お問い合わせ</a>
         </nav>
+
     </header>
 
+
     <main>
-        <section class="page-hero page-hero--profile">
-            <p class="section__eyebrow">PROFILE</p>
-            <h1>プロフィール</h1>
-            <p>私が大切にしていることや、コーチングへの想いをご紹介します。</p>
-        </section>
 
-        <section class="section">
-            <div class="section__inner profile-detail">
-                <div class="profile-preview__image">
-                    <img src="images/profile.png" alt="コーチのプロフィール写真">
-                </div>
-                <div>
-                    <p class="section__eyebrow">ABOUT ME</p>
-                    <h2 class="section__title">はじめまして<br>コーチのゆーちゃんです。</h2>
-                    <p class="section__body">
-                        このページを見ていただき、ありがとうございます。<br>
 
-                        私はこれまで、仕事や家族、プライベートでも「やりたい」を
-                        大切にしながら生きてきました。その中で、心が動くことに飛び込み、成長を感じ、誰かの役に立てることの喜びを感じてきました。<br>
-                        <br>
-                        このページでは私のことやコーチングに対する想いをお伝えできればと思います。,<br>
-                        少しでも「やりたい」と思っていただけたら、ぜひお気軽にご連絡ください。<br>
-                        <br>
-                        コーチングを通して、あなたの本来持っている想いや可能性に気づき、<br>
-                        一歩踏みだすサポートが出来ればと思っています。
 
+<!-- ==========================================
+     01. PROFILE HERO
+     ========================================== -->
+
+<section class="profile-hero">
+
+  <div class="profile-hero__visual">
+    <div class="profile-hero__image-frame">
+      <img src="images/プロフィール青シャツ.png" alt="コーチのゆーちゃん">
+    </div>
+    <p class="profile-hero__photo-caption">COACH / YU-CHAN</p>
+  </div>
+
+  <div class="profile-hero__content">
+    <p class="profile-hero__eyebrow">MEET YOUR COACH</p>
+
+    <p class="profile-hero__intro">はじめまして。</p>
+
+    <h1 class="profile-hero__title">
+      コーチの<br>
+      <span>ゆーちゃん</span>です。
+    </h1>
+
+    <div class="profile-hero__line"></div>
+
+    <p class="profile-hero__message">
+      自分の人生を、<br>
+      自分で選ぶ。
+    </p>
+
+    <p class="profile-hero__description">
+      心が動くことに挑戦する。<br>
+      自分らしく成長する。<br>
+      そして、その力で誰かの役に立つ。
+    </p>
+
+    <a href="#my-story" class="profile-hero__link">
+      <span>私について</span>
+      <span aria-hidden="true">↓</span>
+    </a>
+  </div>
+
+</section>
+
+
+
+
+        <!-- ==========================================
+             02. MY STORY
+             1画面に収める自己紹介
+             ========================================== -->
+
+        <section class="profile-story" id="my-story">
+
+            <div class="profile-story__inner">
+
+                <div class="profile-story__heading">
+
+                    <p class="profile-section__eyebrow">
+                        MY STORY
                     </p>
-                </div>
-            </div>
-        </section>
 
-        <section class="section section--soft">
-            <div class="section__inner values-layout">
-                <div class="values-layout__text">
-                    <p class="section__eyebrow">MY VALUES</p>
-                    <h2 class="section__title">大切にしていること</h2>
-                    <p class="section__body">
-                        どんな気持ちも否定せず、その人自身のペースを尊重することを大切にしています。
-                        安心して話せる時間の中で、自分の想いに気づき、納得できる一歩を見つけられるようサポートします。
+                    <h2>
+                        自分の可能性を信じて、<br>
+                        <span>一歩踏み出す。</span>
+                    </h2>
+
+                    <p class="profile-story__catch">
+                        私が大切にしている生き方。
                     </p>
+
                 </div>
 
-                <div class="values-layout__image">
-                    <img src="images/profile-values.png" alt="大切にしていることを表す写真">
+
+                <div class="profile-story__content">
+
+                    <p>
+                        私は、興味を持ったことに飛び込んでみることを大切にしています。
+                    </p>
+
+                    <p>
+                        新しいことに挑戦し、人と関わり、経験を重ねる。
+                        その中で、昨日までできなかったことができるようになる。
+                        自分の成長を実感できる瞬間が、何より楽しいと感じます。
+                    </p>
+
+                    <p>
+                        そして、身につけた力で誰かの役に立ち、
+                        「ありがとう」「助かった」と言ってもらえる。
+                        そんな瞬間に、大きな喜びを感じます。
+                    </p>
+
+                    <p>
+                        コーチングに出会い、対話を通して人の可能性を引き出すことに魅力を感じました。
+                        自分の本当の気持ちに気づき、自分の意思で一歩を踏み出す。
+                        そのきっかけをつくれるコーチでありたいと思っています。
+                    </p>
+
                 </div>
+
+
+                <div class="profile-story__bottom">
+                    <span>自分らしく生きること。</span>
+                    <span>そして、誰かの人生にも関わること。</span>
+                </div>
+
             </div>
+
         </section>
 
-        <section class="section">
-            <div class="section__inner narrow">
-                <p class="section__eyebrow">BACKGROUND</p>
-                <h2 class="section__title">これまでの歩み</h2>
-                <div class="details-box">
-                    <p><strong>2013年</strong><span>理学療法士として総合病院で働き始める</span></p>
-                    <p><strong>2016年</strong><span>脳神経外科病院にて勤務</span></p>
-                    <p><strong>2017年</strong><span>デイサービス（現在の会社）で働き始める</span></p>
-                    <p><strong>2019年</strong><span>事業所責任者に就任</span></p>
-                    <p><strong>2021年</strong><span>マネージャーに昇進</span></p>
-                    <p><strong>2025年</strong><span>コーチングに出会う</span></p>
-                    <p><strong>2026年</strong><span>銀座コーチングスクールの認定プロコーチ取得</span></p>
-                    <p><strong>現在</strong><span>デイサービスでマネージャーと11店舗を統括し、コーチング活動を実施</span></p>
-                </div>
+
+        <!-- ==========================================
+             03. MY PHILOSOPHY
+             大切にしていること
+             メッセージを中心にした構成
+             ========================================== -->
+
+        <section class="profile-philosophy">
+
+            <div class="profile-philosophy__background-text">
+                LIFE
             </div>
+
+
+            <div class="profile-philosophy__inner">
+
+                <p class="profile-philosophy__eyebrow">
+                    WHAT I BELIEVE
+                </p>
+
+                <h2 class="profile-philosophy__title">
+                    心が動くことに、<br>
+                    <span>まっすぐに。</span>
+                </h2>
+
+                <div class="profile-philosophy__divider"></div>
+
+                <p class="profile-philosophy__message">
+                    「やってみたい」と思った気持ちを信じてみる。<br>
+                    まずは一歩、踏み出してみる。
+                </p>
+
+                <p class="profile-philosophy__message">
+                    その先で出会う人や経験が、<br>
+                    自分の可能性を広げてくれる。
+                </p>
+
+                <p class="profile-philosophy__message">
+                    そして、自分が成長することで、<br>
+                    誰かの力にもなれる。
+                </p>
+
+
+                <div class="profile-philosophy__keywords">
+
+                    <span>好奇心</span>
+                    <span>成長</span>
+                    <span>つながり</span>
+
+                </div>
+
+
+                <p class="profile-philosophy__closing">
+                    今日めっちゃ楽しかった。<br>
+                    明日も楽しみで仕方ない。<br>
+                    そんな毎日を生きたい。
+                </p>
+
+            </div>
+
         </section>
 
-        <section class="contact-section">
-            <div class="contact-section__inner">
-                <p class="section__eyebrow">CONTACT</p>
-                <h2 class="section__title">お話しできることを楽しみにしています。</h2>
-                <a class="button button--light" href="contact.html">お問い合わせ</a>
+
+        <!-- ==========================================
+             04. MY JOURNEY
+             これまでの歩み
+             ========================================== -->
+
+        <section class="profile-journey">
+
+            <div class="profile-journey__inner">
+
+                <div class="profile-journey__heading">
+
+                    <p class="profile-section__eyebrow">
+                        MY JOURNEY
+                    </p>
+
+                    <h2 class="profile-section__title">
+                        これまでの歩み
+                    </h2>
+
+                    <p class="profile-section__lead">
+                        これまでの経験が、今の私につながっています。
+                    </p>
+
+                </div>
+
+
+                <div class="profile-timeline">
+
+                    <article class="profile-timeline__item">
+
+                        <p class="profile-timeline__year">2013</p>
+
+                        <div class="profile-timeline__content">
+                            <h3>理学療法士として働き始める</h3>
+                            <p>総合病院で勤務。</p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="profile-timeline__item">
+
+                        <p class="profile-timeline__year">2016</p>
+
+                        <div class="profile-timeline__content">
+                            <h3>脳神経外科病院へ</h3>
+                            <p>脳神経外科病院にて勤務。</p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="profile-timeline__item">
+
+                        <p class="profile-timeline__year">2017</p>
+
+                        <div class="profile-timeline__content">
+                            <h3>デイサービスで働き始める</h3>
+                            <p>現在の会社に入社。</p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="profile-timeline__item">
+
+                        <p class="profile-timeline__year">2019</p>
+
+                        <div class="profile-timeline__content">
+                            <h3>事業所責任者に就任</h3>
+                            <p>事業所の運営やスタッフのマネジメントに携わる。</p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="profile-timeline__item">
+
+                        <p class="profile-timeline__year">2021</p>
+
+                        <div class="profile-timeline__content">
+                            <h3>マネージャーに就任</h3>
+                            <p>複数の事業所の運営や組織づくりに携わる。</p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="profile-timeline__item">
+
+                        <p class="profile-timeline__year">2025</p>
+
+                        <div class="profile-timeline__content">
+                            <h3>コーチングに出会う</h3>
+                            <p>人との対話を通して、その人自身の可能性を引き出すコーチングに魅力を感じる。</p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="profile-timeline__item profile-timeline__item--highlight">
+
+                        <p class="profile-timeline__year">2026</p>
+
+                        <div class="profile-timeline__content">
+                            <h3>銀座コーチングスクール認定プロコーチ取得</h3>
+                            <p>コーチングの学びを深めながら、コーチとしての活動を開始。</p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="profile-timeline__item profile-timeline__item--current">
+
+                        <p class="profile-timeline__year">NOW</p>
+
+                        <div class="profile-timeline__content">
+                            <h3>現在</h3>
+                            <p>
+                                デイサービスでマネージャーとして11店舗の運営に携わりながら、
+                                コーチング活動を行っています。
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
             </div>
+
         </section>
+
+
+        <!-- ==========================================
+             05. CONTACT
+             ========================================== -->
+
+        <section class="profile-contact">
+
+            <div class="profile-contact__inner">
+
+                <p class="profile-contact__eyebrow">
+                    LET'S TALK
+                </p>
+
+                <h2>
+                    あなたのことも、<br>
+                    聞かせてください。
+                </h2>
+
+                <p class="profile-contact__message">
+                    まずは気軽にお話ししてみませんか？<br>
+                    あなたの想いや、これからのことを一緒に考えていきましょう。
+                </p>
+
+                <a href="contact.html" class="profile-contact__button">
+                    <span>無料体験・お問い合わせはこちら</span>
+                    <span aria-hidden="true">→</span>
+                </a>
+
+                <p class="profile-contact__closing">
+                    YOUR LIFE, YOUR CHOICE.
+                </p>
+
+            </div>
+
+        </section>
+
     </main>
 
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+
     <footer class="site-footer">
-        <a class="site-logo" href="index.html">／Sample</a>
-        <p>© Sample Coaching</p>
+
+        <div class="site-footer__main">
+
+            <div class="site-footer__brand">
+
+                <a class="site-footer__logo" href="index.html">
+                    Your Life,<br>
+                    Your Choice.
+                </a>
+
+                <p class="site-footer__message">
+                    自分の人生を、自分で選ぶ。
+                </p>
+
+            </div>
+
+
+            <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+
+                <a href="index.html">HOME</a>
+                <a href="coaching.html">コーチングについて</a>
+                <a href="profile.html">コーチについて</a>
+                <a href="session.html">セッションの流れ・料金</a>
+                <a href="contact.html">お問い合わせ</a>
+
+            </nav>
+
+
+            <div class="site-footer__contact">
+
+                <p>
+                    まずは気軽に<br>
+                    お話ししてみませんか？
+                </p>
+
+                <a href="contact.html" class="site-footer__contact-button">
+                    <span>お問い合わせ</span>
+                    <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="site-footer__bottom">
+
+            <p>© Your Life, Your Choice. All Rights Reserved.</p>
+
+            <a href="privacy.html">プライバシーポリシー</a>
+
+        </div>
+
     </footer>
 
 </body>
-
 </html>

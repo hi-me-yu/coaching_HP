@@ -1,159 +1,613 @@
+ 
 <!DOCTYPE html>
 <html lang="ja">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="コーチングの内容やセッションの流れをご紹介します。">
-    <title>コーチングについて｜Sample</title>
+    <meta name="description" content="コーチングとは何か。対話を通して自分の気持ちや考えを整理し、自分らしい一歩を見つける時間についてご紹介します。">
+    <meta name="theme-color" content="#fffdfa">
+
+    <title>コーチングについて | 沖野有基 コーチングサイト</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- 共通CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- このページ専用CSS -->
+    <link rel="stylesheet" href="coaching.css">
 </head>
 
 <body>
 
+    <!-- HEADER -->
     <header class="site-header">
-        <a class="site-logo" href="index.html" aria-label="Sample ホーム">／Sample</a>
+
+        <a class="site-logo" href="index.html" aria-label="ホーム">
+            Your Life, Your Choice.
+        </a>
+
         <nav class="site-nav" aria-label="メインナビゲーション">
             <a href="index.html">ホーム</a>
-            <a class="is-current" href="coaching.html" aria-current="page">コーチング</a>
-            <a href="profile.html">プロフィール</a>
+            <a class="is-current" href="coaching.html" aria-current="page">コーチングについて</a>
+            <a href="profile.html">コーチ紹介</a>
+            <a href="session.html">セッションの流れ</a>
             <a class="nav-contact" href="contact.html">お問い合わせ</a>
         </nav>
+
     </header>
 
+
     <main>
-        <section class="page-hero page-hero--coaching">
-            <p class="section__eyebrow">ABOUT COACHING</p>
-            <h1>コーチングについて</h1>
-            <p>自分の想いを言葉にし、自分らしい一歩を見つける対話の時間です。</p>
-        </section>
 
-        <section class="section">
-            <div class="section__inner narrow">
-                <p class="section__eyebrow">WHAT IS COACHING?</p>
-                <h2 class="section__title">自分の中にある答えを、<br>一緒に見つけていく。</h2>
-                <p class="section__body">
-                    コーチングでは、コーチとの対話を通して、今感じていることや大切にしたいことを整理していきます。
-                    コーチが答えを決めるのではなく、問いかけや対話を通じて、あなた自身が納得できる答えを見つけることをサポートします。
-                </p>
-            </div>
-        </section>
 
-        <section class="section section--soft">
-            <div class="section__inner">
-                <p class="section__eyebrow">SESSION FLOW</p>
-                <h2 class="section__title">セッションの流れ</h2>
-                <div class="flow-grid">
-                    <article class="flow-item"><span>01</span>
-                        <h3>今の気持ちを話す</h3>
-                        <p>話したいことから、あなたのペースでお聞かせください。</p>
-                    </article>
-                    <article class="flow-item"><span>02</span>
-                        <h3>考えや想いを整理する</h3>
-                        <p>対話を通して、心にあることを少しずつ言葉にします。</p>
-                    </article>
-                    <article class="flow-item"><span>03</span>
-                        <h3>次の一歩を考える</h3>
-                        <p>これからできそうなことを、一緒に見つけていきます。</p>
-                    </article>
+
+
+
+
+
+<!-- ==========================================
+     01. メインビジュアル
+     ========================================== -->
+
+<section class="coaching-main" aria-labelledby="coaching-main-title">
+
+    <!-- 背景画像 -->
+    <div class="coaching-main__visual">
+        <img
+            src="images/陽だまりの静かな書斎デスク.png"
+            alt="ノートとペンが置かれた明るいデスク"
+        >
+    </div>
+
+    <!-- テキスト -->
+    <div class="coaching-main__content">
+
+        <p class="coaching-main__eyebrow">
+            <span class="coaching-main__eyebrow-line"></span>
+            ABOUT COACHING
+        </p>
+
+        <h1 class="coaching-main__title" id="coaching-main-title">
+            コーチングとは
+        </h1>
+
+    </div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ==========================================
+     02. コーチングとは
+     ========================================== -->
+
+<section class="coaching-explanation" aria-labelledby="coaching-explanation-title">
+
+    <div class="coaching-explanation__inner">
+
+        <!-- セクション見出し -->
+        <div class="coaching-section-heading">
+
+            <p class="coaching-section-heading__eyebrow">
+                WHAT IS COACHING
+            </p>
+
+            <h2 class="coaching-section-heading__title" id="coaching-explanation-title">
+                自分の答えに気づき、<br>
+                <span>人生を自分で選ぶための時間。</span>
+            </h2>
+
+            <p class="coaching-section-heading__lead">
+                コーチとの対話を通して、自分の本当の気持ちや大切にしたいことを見つけていきます。
+            </p>
+
+        </div>
+
+
+        <!-- 3つのステップ -->
+        <div class="coaching-steps">
+
+            <article class="coaching-step">
+
+                <div class="coaching-step__number">01</div>
+
+                <div class="coaching-step__content">
+                    <p class="coaching-step__label">TALK</p>
+                    <h3 class="coaching-step__title">話す</h3>
+
+                    <p class="coaching-step__description">
+                        今感じていることや、<br>
+                        頭の中にある考えを<br>
+                        自由に言葉にしていく。
+                    </p>
                 </div>
+
+            </article>
+
+
+            <div class="coaching-step__connector" aria-hidden="true">
+                <span></span>
             </div>
-        </section>
 
-        <section class="section">
-            <div class="section__inner narrow">
-                <p class="section__eyebrow">DETAILS</p>
-                <h2 class="section__title">セッションのご案内</h2>
 
-                <div class="session-intro">
-                    <div class="session-intro__text">
-                        <p>今の気持ちや考えを、一緒に整理する時間です。</p>
-                        <p>安心してお話しいただけるよう、丁寧にお聞きします。</p>
+            <article class="coaching-step">
+
+                <div class="coaching-step__number">02</div>
+
+                <div class="coaching-step__content">
+                    <p class="coaching-step__label">NOTICE</p>
+                    <h3 class="coaching-step__title">気づく</h3>
+
+                    <p class="coaching-step__description">
+                        対話を重ねる中で、<br>
+                        本当の気持ちや<br>
+                        大切にしたい価値観に気づく。
+                    </p>
+                </div>
+
+            </article>
+
+
+            <div class="coaching-step__connector" aria-hidden="true">
+                <span></span>
+            </div>
+
+
+            <article class="coaching-step">
+
+                <div class="coaching-step__number">03</div>
+
+                <div class="coaching-step__content">
+                    <p class="coaching-step__label">CHOOSE</p>
+                    <h3 class="coaching-step__title">選ぶ</h3>
+
+                    <p class="coaching-step__description">
+                        自分が本当に望む方向を考え、<br>
+                        これからの一歩を<br>
+                        自分自身で選んでいく。
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- メッセージ -->
+        <div class="coaching-explanation__message">
+
+            <p class="coaching-explanation__message-label">
+                YOUR LIFE. YOUR CHOICE.
+            </p>
+
+            <p class="coaching-explanation__message-text">
+                答えを与えるのではなく、<br>
+                <span>あなたの中にある答えを、一緒に見つけていく。</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ==========================================
+     03. DIALOGUE
+     写真と文章の2カラムレイアウト
+     ========================================== -->
+
+<section class="coaching-dialogue" aria-labelledby="coaching-dialogue-title">
+
+    <div class="coaching-dialogue__inner">
+
+        <!-- セクション見出し -->
+        <div class="coaching-section-heading">
+
+            <p class="coaching-section-heading__eyebrow">
+                THROUGH DIALOGUE
+            </p>
+
+            <h2 class="coaching-section-heading__title" id="coaching-dialogue-title">
+                対話を通して、見えてくるもの。
+            </h2>
+
+            <p class="coaching-section-heading__lead">
+                自分の気持ちを言葉にすることで、少しずつ変化が生まれていきます。
+            </p>
+
+        </div>
+
+
+        <!-- 写真と3つの変化 -->
+        <div class="coaching-dialogue__layout">
+
+
+            <!-- 左側：コーチング写真 -->
+            <div class="coaching-dialogue__visual">
+
+                <img
+                    src="images/和やかなコーチング相談風景.png"
+                    alt="コーチとクライアントが対話している様子"
+                >
+
+            </div>
+
+
+            <!-- 右側：3つの変化 -->
+            <div class="coaching-dialogue__list">
+
+
+                <!-- 01 -->
+                <article class="coaching-dialogue__item">
+
+                    <div class="coaching-dialogue__number">01</div>
+
+                    <div class="coaching-dialogue__content">
+
+                        <p class="coaching-dialogue__label">
+                            AWARENESS
+                        </p>
+
+                        <h3>
+                            自分の気持ちに気づく
+                        </h3>
+
+                        <p>
+                            何となく感じていた不安や違和感、
+                            本当はやってみたいと思っていたこと。
+                            対話を通して、自分の内側にある想いを
+                            少しずつ言葉にしていきます。
+                        </p>
+
                     </div>
-                    <img class="session-intro__image" src="./images/session-navi.png" alt="コーチのプロフィール写真">
-                </div>
 
-                <div class="details-box">
-                    <p><strong>実施方法</strong><span>オンライン／対面など</span></p>
-                    <p><strong>時間</strong><span>初回３０分無料／通常セッション 60分</span></p>
-                    <p><strong>料金</strong><span>下記参照下さい</span></p>
-                </div>
+                </article>
+
+
+                <!-- 02 -->
+                <article class="coaching-dialogue__item">
+
+                    <div class="coaching-dialogue__number">02</div>
+
+                    <div class="coaching-dialogue__content">
+
+                        <p class="coaching-dialogue__label">
+                            DISCOVERY
+                        </p>
+
+                        <h3>
+                            大切にしたいことを知る
+                        </h3>
+
+                        <p>
+                            自分が本当に大切にしたいことや、
+                            これまで気づかなかった価値観。
+                            対話を重ねることで、
+                            自分らしさが見えてきます。
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 03 -->
+                <article class="coaching-dialogue__item">
+
+                    <div class="coaching-dialogue__number">03</div>
+
+                    <div class="coaching-dialogue__content">
+
+                        <p class="coaching-dialogue__label">
+                            ACTION
+                        </p>
+
+                        <h3>
+                            自分らしい一歩を見つける
+                        </h3>
+
+                        <p>
+                            誰かに決められた答えではなく、
+                            自分が納得できる選択を。
+                            これからの一歩を
+                            自分自身で選んでいきます。
+                        </p>
+
+                    </div>
+
+                </article>
+
+
             </div>
-        </section>
 
-        <section class="pricing" id="pricing">
-            <div class="pricing__inner">
-                <p class="pricing__label">SESSION MENU</p>
-                <h2 class="pricing__title">料金のご案内</h2>
-                <p class="pricing__lead">
-                    まずは初回60分の無料セッションで、お気軽にご相談ください。
+        </div>
+
+
+        <!-- 下部メッセージ -->
+        <div class="coaching-dialogue__message">
+
+            <p class="coaching-dialogue__message-label">
+                YOUR LIFE. YOUR CHOICE.
+            </p>
+
+            <p class="coaching-dialogue__message-text">
+                答えを与えるのではなく、<br>
+                <span>あなたの中にある答えを、一緒に見つけていく。</span>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+        <!-- ==========================================
+         04.対話はこんなふうに進みますセクション
+             ========================================== -->
+
+        <section class="coaching-process" aria-labelledby="coaching-process-title">
+
+            <div class="coaching-process__inner">
+
+                <div class="coaching-section-heading">
+                    <p class="coaching-section-heading__eyebrow">
+                        SESSION PROCESS
+                    </p>
+
+                    <h2 class="coaching-section-heading__title" id="coaching-process-title">
+                        対話は、こんなふうに進みます。
+                    </h2>
+
+                    <p class="coaching-section-heading__lead">
+                        決まった答えに誘導するのではなく、あなたのペースで進めていきます。
+                    </p>
+                </div>
+
+
+                <div class="coaching-process__flow">
+
+                    <article class="coaching-process__step">
+
+                        <div class="coaching-process__shape">
+                            <span class="coaching-process__step-number">STEP</span>
+                            <span class="coaching-process__step-count">01</span>
+                        </div>
+
+                        <h3>今の気持ちを話す</h3>
+
+                        <p>
+                            今感じていることや、<br>
+                            話してみたいことを<br>
+                            自由に話してください。
+                        </p>
+
+                    </article>
+
+
+                    <div class="coaching-process__connector" aria-hidden="true">
+                        <span></span>
+                    </div>
+
+
+                    <article class="coaching-process__step">
+
+                        <div class="coaching-process__shape coaching-process__shape--middle">
+                            <span class="coaching-process__step-number">STEP</span>
+                            <span class="coaching-process__step-count">02</span>
+                        </div>
+
+                        <h3>考えや想いを整理する</h3>
+
+                        <p>
+                            質問や対話を通して、<br>
+                            自分の考えや大切にしたい<br>
+                            ことを整理していきます。
+                        </p>
+
+                    </article>
+
+
+                    <div class="coaching-process__connector" aria-hidden="true">
+                        <span></span>
+                    </div>
+
+
+                    <article class="coaching-process__step">
+
+                        <div class="coaching-process__shape coaching-process__shape--last">
+                            <span class="coaching-process__step-number">STEP</span>
+                            <span class="coaching-process__step-count">03</span>
+                        </div>
+
+                        <h3>次の一歩を見つける</h3>
+
+                        <p>
+                            自分がどうしたいのかを<br>
+                            確かめながら、これからの<br>
+                            一歩を考えていきます。
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <p class="coaching-process__message">
+                    うまく話そうとしなくても大丈夫です。<br>
+                    まとまっていない気持ちも、そのまま聞かせてください。
                 </p>
 
-                <div class="pricing__grid">
-                    <article class="pricing-card pricing-card--featured">
-                        <p class="pricing-card__number">01</p>
-                        <p class="pricing-card__tag">FIRST SESSION</p>
-                        <h3 class="pricing-card__title">初回セッション</h3>
-                        <p class="pricing-card__description">
-                            現在のお悩みや目標を伺い、今後の進め方を一緒に考えます。
-                        </p>
-                        <p class="pricing-card__price">
-                            <span class="pricing-card__amount">無料</span>
-                            <span class="pricing-card__unit">60分</span>
-                        </p>
-                    </article>
-
-                    <article class="pricing-card">
-                        <p class="pricing-card__number">02</p>
-                        <p class="pricing-card__tag">SINGLE SESSION</p>
-                        <h3 class="pricing-card__title">通常セッション</h3>
-                        <p class="pricing-card__description">
-                            お話を伺いながら、考えや気持ちを整理し、次の一歩を考えます。
-                        </p>
-                        <p class="pricing-card__price">
-                            <span class="pricing-card__amount pricing-card__amount--pending">
-                                料金調整中
-                            </span>
-                            <span class="pricing-card__unit">1回ごと</span>
-                        </p>
-                    </article>
-
-                    <article class="pricing-card">
-                        <p class="pricing-card__number">03</p>
-                        <p class="pricing-card__tag">CONTINUOUS SESSION</p>
-                        <h3 class="pricing-card__title">継続セッション</h3>
-                        <p class="pricing-card__description">
-                            ご希望の頻度やテーマに合わせて、継続的にサポートします。
-                        </p>
-                        <p class="pricing-card__price">
-                            <span class="pricing-card__amount pricing-card__amount--pending">
-                                個別にご案内
-                            </span>
-                        </p>
-                    </article>
-                </div>
-
-                <p class="pricing__note">
-                    継続を無理におすすめすることはありません。
-                    料金や進め方についても、お気軽にご相談ください。
-                </p>
             </div>
+
         </section>
 
-        <section class="contact-section">
-            <div class="contact-section__inner">
-                <p class="section__eyebrow">CONTACT</p>
-                <h2 class="section__title">お問い合わせはこちら</h2>
-                <a class="button button--light" href="contact.html">お問い合わせ</a>
-            </div>
-        </section>
-    </main>
 
-    <footer class="site-footer">
-        <a class="site-logo" href="index.html">／Sample</a>
-        <p>© Sample Coaching</p>
-    </footer>
+
+
+
+
+
+
+
+<!-- ==========================================
+     05. FREE TRIAL CTA
+     ページの締めくくり・無料体験への誘導
+     ========================================== -->
+
+<section class="coaching-session-info" aria-labelledby="coaching-session-info-title">
+
+    <!-- 背景写真 -->
+    <div class="coaching-session-info__visual">
+        <img
+            src="images/朝日に佇む孤高のハイカー.png"
+            alt=""
+            aria-hidden="true"
+        >
+    </div>
+
+    <!-- 写真の上に重ねるレイヤー -->
+    <div class="coaching-session-info__overlay"></div>
+
+    <!-- コンテンツ -->
+    <div class="coaching-session-info__inner">
+
+        <p class="coaching-session-info__eyebrow">
+            YOUR LIFE, YOUR CHOICE.
+        </p>
+
+        <div class="coaching-session-info__line"></div>
+
+        <h2 id="coaching-session-info-title">
+            自分の人生を、<br>
+            <span>自分で選ぶ。</span>
+        </h2>
+
+        <p class="coaching-session-info__description">
+            誰かの期待に応えるためでもなく、<br>
+            誰かの正解に合わせるためでもなく。
+        </p>
+
+        <p class="coaching-session-info__message">
+            自分が本当に望んでいることに気づき、<br>
+            自分の意思で一歩を踏み出していく。
+        </p>
+
+        <p class="coaching-session-info__closing">
+            そのきっかけを、ここから。
+        </p>
+
+        <a href="contact.html" class="coaching-session-info__link">
+            <span>無料体験セッションに申し込む</span>
+            <span aria-hidden="true">→</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+   <!-- ==========================================
+     FOOTER
+     ========================================== -->
+
+<footer class="site-footer">
+
+    <div class="site-footer__main">
+
+        <!-- ロゴ・メッセージ -->
+        <div class="site-footer__brand">
+
+            <a class="site-footer__logo" href="index.html">
+                Your Life,<br>
+                Your Choice.
+            </a>
+
+            <p class="site-footer__message">
+                自分の人生を、自分で選ぶ。
+            </p>
+
+        </div>
+
+
+        <!-- ナビゲーション -->
+        <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+
+            <a href="index.html">HOME</a>
+
+            <a href="coaching.html">コーチングについて</a>
+
+            <a href="profile.html">コーチについて</a>
+
+            <a href="session.html">セッションの流れ・料金</a>
+
+            <a href="contact.html">お問い合わせ</a>
+
+        </nav>
+
+
+        <!-- お問い合わせ -->
+        <div class="site-footer__contact">
+
+            <p>
+                まずは気軽に<br>
+                お話ししてみませんか？
+            </p>
+
+            <a href="contact.html" class="site-footer__contact-button">
+
+                <span>お問い合わせ</span>
+
+                <span aria-hidden="true">→</span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- コピーライト -->
+    <div class="site-footer__bottom">
+
+        <p>© Your Life, Your Choice. All Rights Reserved.</p>
+
+        <a href="privacy.html">プライバシーポリシー</a>
+
+    </div>
+
+</footer>
 
 </body>
-
 </html>
